@@ -16,8 +16,8 @@
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "26 Nov 12:31: no Northampton Ford sales roles on Allen's job list (Sales Advisor OMODA Northampton is in your list).",
-    "lastChecked": "2026-11-27T06:41:38Z"
+    "note": "30 Nov 06:31: no Ford Northampton sales roles seen on Allen job list (first 20 of 51 checked).",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "allen-kia-mk",
@@ -25,9 +25,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "29 Nov 17:31: Allen's job site still couldn't be loaded, so the Sales Advisor Kia PBV role couldn't be re-proved – kept off PLAN for now.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "openRoles": 1,
+    "note": "30 Nov 06:31: Sales Advisor Kia PBV (8800617, posted 26 Nov) re-proved open – back in PLAN.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -76,8 +76,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "26 Nov 12:31: Indeed alert still shows a Bells Motor Group Sales Executive in Bedford (£28k–£55k) but no listing could be found or opened to prove it – not added.",
-    "lastChecked": "2026-11-26T12:50:00Z"
+    "note": "30 Nov 06:31: only an aggregator copy of Bells Kia Bedford Sales Exec (£20k/£50k+ OTE) from 1 Oct – too old, no source.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "bells-volvo-northampton",
@@ -106,8 +106,8 @@
     "area": "Bedford",
     "careersUrl": "https://www.careers.group1auto.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Group 1 Bedford sales pages found all say 'Job has Expired'.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Group 1 Bedford Sales Exec (005544) expired.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "bmw-luton",
@@ -116,8 +116,8 @@
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "Sytner Luton Sales Executive advert needs automotive sales experience (16 Nov) – not a fit.",
-    "lastChecked": "2026-11-16"
+    "note": "30 Nov 06:31: Sytner Luton Sales Exec closed Sept 2025 and needs experience.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "carnet-bedford",
@@ -146,8 +146,8 @@
     "area": "Bedford",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Steven Eagell vacancies table empty; Workday list couldn't be opened.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: vacancies table empty; recruitment line 01234 827198.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "eagell-toyota-mk",
@@ -156,8 +156,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": 0,
-    "note": "Steven Eagell vacancies table empty 18 Nov; recruitment line 01908 248911",
-    "lastChecked": "2026-11-19"
+    "note": "30 Nov 06:31: vacancies table empty; recruitment line 01908 248911.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "eagell-toyota-northampton",
@@ -166,8 +166,8 @@
     "area": "Northampton",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": 0,
-    "note": "Recruitment line 01604 788304 – no sales vacancies on Steven Eagell careers page 13 Nov",
-    "lastChecked": "2026-11-19"
+    "note": "30 Nov 06:31: vacancies table empty; recruitment line 01604 788304.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "eh-ford-bedford",
@@ -176,8 +176,8 @@
     "area": "Bedford",
     "careersUrl": "https://careers.lithia.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Service Advisor (23455) page still live but first posted April – too old to add.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Service Advisor (23455, £28,665 basic / ~£42k OTE) page loads but no dates, list blocked – not proved.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "eh-ford-mk",
@@ -206,8 +206,8 @@
     "area": "Luton",
     "careersUrl": "https://careers.lithia.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: a Trainee Sales Executive Bedford Ford (£22k/£42k OTE) copy seen on an aggregator, but the official Lithia page couldn't be opened – not added. Sales Administrator MK (£25,480) page undated.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Trainee Sales Exec Bedford Ford (27268, £22k/£42k OTE) seen on aggregator, Lithia page blocked – not proved. Worth checking yourself.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "fs-performance",
@@ -246,8 +246,8 @@
     "area": "Northampton",
     "careersUrl": "https://careers.listers.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Car Sales Exec (33236) says 'This vacancy is now closed'.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: only Northampton role is Parts Supervisor.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "lr-northampton",
@@ -266,8 +266,8 @@
     "area": "Bedford",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": 0,
-    "note": "23 Nov 07:31: job site couldn't be opened this run to re-prove the vacancy – taken off your list until a run confirms it again. 23 Nov 06:31: Sales Executive (vacancy 6177, £27k basic / £50k+ OTE) live and on Marshall vacancy list – added.",
-    "lastChecked": "2026-11-23"
+    "note": "30 Nov 06:31: no Land Rover Bedford Sales Exec found; only management roles.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "marshall-volvo-mk",
@@ -286,8 +286,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Sales Executive 5109 page loads (£27k/£50k+ OTE) but no apply button or live-list match could be confirmed – not added.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Car Sales Exec 5109 (£27k/£50k+ OTE, sales experience from any customer-facing job OK) page loads but no apply button/dates and Marshall list blocked – not proved.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "mb-milton-keynes",
@@ -366,8 +366,8 @@
     "area": "Milton Keynes",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Used Car Sales Exec MK (877526) shows closing date 23/06/2026 – closed.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Used Car Sales Exec MK (877526) closed 23/06/2026; nothing current.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "richard-sanders-renault",
@@ -416,8 +416,8 @@
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "25 Nov 12:31: Sytner Bedford (Mercedes) and Luton (BMW) sales ads found are old (closed Sept 2025) and need car sales experience – nothing current nearby.",
-    "lastChecked": "2026-11-25"
+    "note": "30 Nov 06:31: no Sytner sales vacancies nearby.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
@@ -426,8 +426,8 @@
     "area": "Luton",
     "careersUrl": "https://careers.thurlownunn.co.uk/jobs",
     "openRoles": 0,
-    "note": "23 Nov 06:31: only vacancy is Sales Administrator (maternity cover) Luton; job page wouldn't load, pay 'Competitive' – not added.",
-    "lastChecked": "2026-11-23"
+    "note": "30 Nov 06:31: Sales Administrator (maternity cover) Luton listed but page also says no opportunities and apply link blocked – not proved.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "wollaston-bmw",
@@ -436,8 +436,8 @@
     "area": "Northampton",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "Older listings need 1yr car sales; nothing current found",
-    "lastChecked": "2026-11-11"
+    "note": "30 Nov 06:31: only expired agency listings.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "parkway-vw-kettering",
@@ -446,8 +446,8 @@
     "area": "Northampton",
     "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Retail Consultant (1486528, £58k OTE, sales experience not necessary) page seen but jobs list couldn't be opened to confirm – not added.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Retail Consultant (1486528, £58k OTE, no sales experience needed) page loads but no dates and jobs list blocked – not proved, not added.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "grainger-letchworth",
@@ -456,8 +456,8 @@
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Letchworth Sales Exec needs 2 yrs motor sales; Huntingdon Sales Exec page couldn't be opened.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: Sales Executive Huntingdon OMODA|JAECOO (£35k–£55k OTE, car sales experience not essential) live on Grainger list, but no posted date to confirm it is under 30 days old – not added.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -466,8 +466,8 @@
     "area": "Biggleswade",
     "careersUrl": "https://careers.webuyanycar.com",
     "openRoles": 0,
-    "note": "23 Nov 06:31: Area Sales Executive Bedford (4936) and Northampton (4938) seen on an aggregator (~17 Nov) but WBAC pages blocked – unproven, worth a look.",
-    "lastChecked": "2026-11-23"
+    "note": "30 Nov 06:31: Sales Executive Luton (4502, £28,200 / OTE £35,220) page loads but no date and not confirmed on live list – not proved.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "gates-stevenage",
@@ -476,8 +476,8 @@
     "area": "Stevenage",
     "careersUrl": "https://careers.gates.co.uk/jobs",
     "openRoles": 0,
-    "note": "23 Nov 07:31: job site couldn't be opened this run to re-prove the vacancy – taken off your list until a run confirms it again. 23 Nov 06:31: Trainee Sales Executive BYD re-proved open (form + on Gates jobs list) – back in your list.",
-    "lastChecked": "2026-11-23"
+    "note": "30 Nov 06:31: Gates careers site blocked; no BYD Trainee listing proved.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "allen-omoda-northampton",
@@ -485,9 +485,9 @@
     "group": "Allen Motor Group",
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "29 Nov 17:31: Allen's job site still couldn't be loaded, so the Sales Advisor OMODA role couldn't be re-proved – kept off PLAN for now.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "openRoles": 1,
+    "note": "30 Nov 06:31: Sales Advisor OMODA (8761238, posted 18 Nov) re-proved open – back in PLAN.",
+    "lastChecked": "2026-11-30T06:52:13Z"
   },
   {
     "id": "glyn-hopkin-st-albans",
@@ -496,7 +496,7 @@
     "area": "St Albans",
     "careersUrl": "https://www.glynhopkin.com/careers/",
     "openRoles": 0,
-    "note": "29 Nov 17:31: Glyn Hopkin careers list (10 roles) shows no Bedford/MK/Luton sales roles; nearest is a Parts Driver in MK.",
-    "lastChecked": "2026-11-29T17:55:00Z"
+    "note": "30 Nov 06:31: careers list shows Sales Advisor MK (no closing date, page blocked) and Chery St Albans £30k–£50k OTE – not proved. CV email still valid (type careers@ by hand; page link misspells it).",
+    "lastChecked": "2026-11-30T06:52:13Z"
   }
 ]
