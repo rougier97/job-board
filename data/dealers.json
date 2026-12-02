@@ -7,7 +7,7 @@
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
     "note": "2 Dec 06:31: no sales roles for this site on Allen job list (first 40 checked).",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "allen-ford-northampton",
@@ -17,7 +17,7 @@
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
     "note": "2 Dec 06:31: no sales roles for this site on Allen job list (first 40 checked).",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "allen-kia-mk",
@@ -25,9 +25,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "Listing couldn't be re-checked at 07:37 UTC (job site unreachable) – removed from PLAN until proved open again.",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "openRoles": 1,
+    "note": "2 Dec 08:31: Sales Advisor Kia PBV MK re-checked open (page + Allen job list).",
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -37,7 +37,7 @@
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
     "note": "2 Dec 06:31: Commercial Sales Advisor MAXUS Northampton still on Allen list but posted 15 Sep – over 30 days old, not added.",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "allen-omoda-mk",
@@ -47,7 +47,7 @@
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
     "note": "Listing couldn't be re-checked at 07:37 UTC (job site unreachable) – removed from PLAN until proved open again.",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "auto-globe",
@@ -455,9 +455,9 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": 0,
-    "note": "Listing couldn't be re-checked at 07:37 UTC (job site unreachable) – removed from PLAN until proved open again.",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "openRoles": 1,
+    "note": "2 Dec 08:31: Sales Executive Huntingdon re-checked open (page + Grainger careers list).",
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -485,9 +485,9 @@
     "group": "Allen Motor Group",
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "Listing couldn't be re-checked at 07:37 UTC (job site unreachable) – removed from PLAN until proved open again.",
-    "lastChecked": "2026-12-02T06:41:25Z"
+    "openRoles": 1,
+    "note": "2 Dec 08:31: Sales Advisor OMODA Northampton re-checked open (page + Allen job list).",
+    "lastChecked": "2026-12-02T08:38:11Z"
   },
   {
     "id": "glyn-hopkin-st-albans",
