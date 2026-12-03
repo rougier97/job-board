@@ -25,8 +25,8 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 1,
-    "note": "3 Dec 08:31: Sales Advisor Kia PBV re-proved open (page + Allen jobs list).",
+    "openRoles": 0,
+    "note": "3 Dec 11:31: listing couldn't be opened (job page unreachable this run) – removed from PLAN until proved open again.",
     "lastChecked": "2026-12-03T08:42:58Z"
   },
   {
@@ -455,8 +455,8 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": 1,
-    "note": "3 Dec 08:31: Sales Executive Huntingdon re-proved open (page + careers list).",
+    "openRoles": 0,
+    "note": "3 Dec 11:31: listing couldn't be opened (job page unreachable this run) – removed from PLAN until proved open again.",
     "lastChecked": "2026-12-03T08:42:58Z"
   },
   {
