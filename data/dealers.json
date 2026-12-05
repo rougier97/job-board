@@ -325,9 +325,9 @@
   "group": "Motorvogue",
   "area": "Bedford",
   "careersUrl": "",
-  "openRoles": "1",
-  "note": "5 Dec 17:31: Sales Executive (Bedford) live on Motorvogue site, no experience needed, closes 31/12/2026 – added.",
-  "lastChecked": "2026-12-05T17:45:58Z"
+  "openRoles": 0,
+  "note": "5 Dec 19:31: Sales Executive (Bedford) taken out – couldn't reach the Motorvogue page this run to re-prove it's open.",
+  "lastChecked": "2026-12-05T19:43:45Z"
  },
  {
   "id": "motorvogue-northampton",
@@ -456,8 +456,8 @@
   "area": "Letchworth",
   "careersUrl": "https://www.graingermotorgroup.com/careers",
   "openRoles": "1",
-  "note": "5 Dec 17:31: Sales Executive (Huntingdon) still live on Grainger list.",
-  "lastChecked": "2026-12-05T17:45:58Z"
+  "note": "5 Dec 19:31: Sales Executive (Huntingdon) still live on Grainger list.",
+  "lastChecked": "2026-12-05T19:43:45Z"
  },
  {
   "id": "webuyanycar-biggleswade",
@@ -466,8 +466,8 @@
   "area": "Biggleswade",
   "careersUrl": "https://careers.webuyanycar.com",
   "openRoles": "8",
-  "note": "5 Dec 17:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
-  "lastChecked": "2026-12-05T17:45:58Z"
+  "note": "5 Dec 19:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
+  "lastChecked": "2026-12-05T19:43:45Z"
  },
  {
   "id": "gates-stevenage",
@@ -505,8 +505,8 @@
   "group": "Marshall Motor Group",
   "area": "Letchworth",
   "careersUrl": "https://careers.marshall.co.uk",
-  "openRoles": "1",
-  "note": "5 Dec 17:31: found in nearby sweep – Sales Executive (6971) £27k basic added.",
-  "lastChecked": "2026-12-05T17:45:58Z"
+  "openRoles": 0,
+  "note": "5 Dec 19:31: Sales Executive (6971) taken out – couldn't reach the Marshall page this run to re-prove it's open.",
+  "lastChecked": "2026-12-05T19:43:45Z"
  }
 ]
