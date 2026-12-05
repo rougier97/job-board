@@ -1,502 +1,512 @@
 [
-  {
-    "id": "allen-chery-mk",
-    "name": "Allen Motor Group – Chery Milton Keynes",
-    "group": "Allen Motor Group",
-    "area": "Milton Keynes",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: no sales role for this site on Allen list.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "allen-ford-northampton",
-    "name": "Allen Motor Group – Ford Northampton",
-    "group": "Allen Motor Group",
-    "area": "Northampton",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: no sales role for this site on Allen list.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "allen-kia-mk",
-    "name": "Allen Motor Group – Kia Milton Keynes",
-    "group": "Allen Motor Group",
-    "area": "Milton Keynes",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 1,
-    "note": "5 Dec 12:31: Sales Advisor – Kia PBV MK still live on Allen list.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "allen-maxus-northampton",
-    "name": "Allen Motor Group – MAXUS Northampton",
-    "group": "Allen Motor Group",
-    "area": "Northampton",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "2 Dec 06:31: Commercial Sales Advisor MAXUS Northampton still on Allen list but posted 15 Sep – over 30 days old, not added.",
-    "lastChecked": "2026-12-04T21:40:00Z"
-  },
-  {
-    "id": "allen-omoda-mk",
-    "name": "Allen Motor Group – OMODA Milton Keynes",
-    "group": "Allen Motor Group",
-    "area": "Milton Keynes",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: no sales role for this site on Allen list.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "auto-globe",
-    "name": "Auto Globe",
-    "group": "Independent",
-    "area": "Milton Keynes",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "bells-kia-northampton",
-    "name": "Bells Kia Northampton",
-    "group": "Bells Motor Group",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "bells-volvo-bedford",
-    "name": "Bells Volvo Bedford",
-    "group": "Bells Motor Group",
-    "area": "Bedford",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: only an aggregator copy of Bells Kia Bedford Sales Exec (£20k/£50k+ OTE) from 1 Oct – too old, no source.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "bells-volvo-northampton",
-    "name": "Bells Volvo Northampton",
-    "group": "Bells Motor Group",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "bf-cars",
-    "name": "B&F Cars Northampton",
-    "group": "Independent",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "bmw-bedford",
-    "name": "BMW Bedford",
-    "group": "Group 1 Automotive",
-    "area": "Bedford",
-    "careersUrl": "https://www.careers.group1auto.co.uk",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: Group 1 Bedford Sales Exec (005544) expired.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "bmw-luton",
-    "name": "BMW Luton",
-    "group": "Sytner",
-    "area": "Luton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: only Sytner Luton Sales Exec ad found closed 2 Sep 2025 and needs car sales experience.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "carnet-bedford",
-    "name": "Carnet Bedford",
-    "group": "Independent",
-    "area": "Bedford",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No vacancies page or job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "crystal-motor-company",
-    "name": "Crystal Motor Company",
-    "group": "Independent",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "eagell-toyota-bedford",
-    "name": "Steven Eagell Toyota Bedford",
-    "group": "Steven Eagell",
-    "area": "Bedford",
-    "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "eagell-toyota-mk",
-    "name": "Steven Eagell Toyota Milton Keynes",
-    "group": "Steven Eagell",
-    "area": "Milton Keynes",
-    "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "eagell-toyota-northampton",
-    "name": "Steven Eagell Toyota Northampton",
-    "group": "Steven Eagell",
-    "area": "Northampton",
-    "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "eh-ford-bedford",
-    "name": "Evans Halshaw Ford Bedford",
-    "group": "Evans Halshaw",
-    "area": "Bedford",
-    "careersUrl": "https://careers.lithia.co.uk",
-    "openRoles": 0,
-    "note": "4 Dec 06:31: Service Advisor (23455) page has Apply Now but no date and no live list – not proved.",
-    "lastChecked": "2026-12-04T06:39:57Z"
-  },
-  {
-    "id": "eh-ford-mk",
-    "name": "Evans Halshaw Ford Milton Keynes",
-    "group": "Evans Halshaw",
-    "area": "Milton Keynes",
-    "careersUrl": "https://careers.lithia.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-19"
-  },
-  {
-    "id": "eh-vauxhall-bedford",
-    "name": "Evans Halshaw Vauxhall Bedford",
-    "group": "Evans Halshaw",
-    "area": "Bedford",
-    "careersUrl": "https://careers.lithia.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-19"
-  },
-  {
-    "id": "evans-halshaw-group",
-    "name": "Evans Halshaw (nearby group vacancies)",
-    "group": "Evans Halshaw",
-    "area": "Luton",
-    "careersUrl": "https://careers.lithia.co.uk",
-    "openRoles": 0,
-    "note": "5 Dec 06:31: no new nearby sales ads found (only Bedford Service Advisor and old MK Sales Administrator).",
-    "lastChecked": "2026-12-05T06:50:16Z"
-  },
-  {
-    "id": "fs-performance",
-    "name": "FS Performance",
-    "group": "Independent",
-    "area": "Luton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No vacancies page or job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "hampton-car-sales",
-    "name": "Hampton Car Sales",
-    "group": "Independent",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "jaguar-northampton",
-    "name": "Jaguar Northampton",
-    "group": "Sytner",
-    "area": "Northampton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "listers-honda-northampton",
-    "name": "Listers Honda Northampton",
-    "group": "Listers",
-    "area": "Northampton",
-    "careersUrl": "https://careers.listers.co.uk",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: only Northampton role is Parts Supervisor.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "lr-northampton",
-    "name": "Land Rover Northampton",
-    "group": "Sytner",
-    "area": "Northampton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "marshall-lr-bedford",
-    "name": "Marshall Land Rover Bedford",
-    "group": "Marshall Motor Group",
-    "area": "Bedford",
-    "careersUrl": "https://careers.marshall.co.uk",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: no Land Rover Bedford Sales Exec found; only management roles.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "marshall-volvo-mk",
-    "name": "Marshall Volvo Milton Keynes",
-    "group": "Marshall Motor Group",
-    "area": "Milton Keynes",
-    "careersUrl": "https://careers.marshall.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-16"
-  },
-  {
-    "id": "marshall-vw-mk",
-    "name": "Marshall Volkswagen Milton Keynes",
-    "group": "Marshall Motor Group",
-    "area": "Milton Keynes",
-    "careersUrl": "https://careers.marshall.co.uk",
-    "openRoles": 0,
-    "note": "4 Dec 06:31: Car Sales Executive (5109) page still has no apply button or date – not added.",
-    "lastChecked": "2026-12-04T06:39:57Z"
-  },
-  {
-    "id": "mb-milton-keynes",
-    "name": "Mercedes-Benz of Milton Keynes",
-    "group": "Sytner",
-    "area": "Milton Keynes",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "mb-northampton",
-    "name": "Mercedes-Benz of Northampton",
-    "group": "Sytner",
-    "area": "Northampton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "mini-luton",
-    "name": "MINI Luton",
-    "group": "Sytner",
-    "area": "Luton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "motorvogue-bedford",
-    "name": "Motorvogue Bedford",
-    "group": "Motorvogue",
-    "area": "Bedford",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "26 Nov 12:31: an old Motorvogue Bedford Sales Exec ad (£20k basic/£40k OTE, no experience needed) closed July 2025; nothing current.",
-    "lastChecked": "2026-11-26T12:50:00Z"
-  },
-  {
-    "id": "motorvogue-northampton",
-    "name": "Motorvogue Northampton",
-    "group": "Motorvogue",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "nmj-motorhouse",
-    "name": "NMJ Motorhouse",
-    "group": "Independent",
-    "area": "Milton Keynes",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "parkway-vw-northampton",
-    "name": "Parkway Volkswagen Northampton",
-    "group": "Parkway",
-    "area": "Northampton",
-    "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
-    "openRoles": 0,
-    "note": "23 Nov 06:31: careers site couldn't be opened; only technician/apprentice ads seen.",
-    "lastChecked": "2026-11-23"
-  },
-  {
-    "id": "perrys-mk",
-    "name": "Perrys Motor Sales",
-    "group": "Perrys",
-    "area": "Milton Keynes",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: Used Car Sales Exec MK (877526) closed 23/06/2026; nothing current.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "richard-sanders-renault",
-    "name": "Richard Sanders Renault",
-    "group": "Independent",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "Has run car sales apprenticeships before. None open now",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "sm-specialist-cars",
-    "name": "SM Specialist Cars",
-    "group": "Independent",
-    "area": "Bedford",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "No vacancies page or job ads found",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "smart-milton-keynes",
-    "name": "smart of Milton Keynes",
-    "group": "Sytner",
-    "area": "Milton Keynes",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "",
-    "lastChecked": "2026-11-14"
-  },
-  {
-    "id": "stratstone-exotics",
-    "name": "Stratstone Exotics",
-    "group": "Stratstone",
-    "area": "Milton Keynes",
-    "careersUrl": "https://careers.stratstone.com",
-    "openRoles": 0,
-    "note": "Only aftersales/parts roles in MK right now",
-    "lastChecked": "2026-11-11"
-  },
-  {
-    "id": "sytner-select-northampton",
-    "name": "Sytner Select Northampton",
-    "group": "Sytner",
-    "area": "Northampton",
-    "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "3 Dec 17:31: no nearby Sytner sales/trainee ads proved open (only closed High Wycombe/Coventry trainee ads).",
-    "lastChecked": "2026-12-03T17:50:03Z"
-  },
-  {
-    "id": "thurlow-nunn-vauxhall-luton",
-    "name": "Thurlow Nunn Vauxhall Luton",
-    "group": "Thurlow Nunn",
-    "area": "Luton",
-    "careersUrl": "https://careers.thurlownunn.co.uk/jobs",
-    "openRoles": 0,
-    "note": "2 Dec 12:31: only an old Northampton Sales Consultant ad (Aug) – too old.",
-    "lastChecked": "2026-12-02T13:06:31Z"
-  },
-  {
-    "id": "wollaston-bmw",
-    "name": "Wollaston BMW",
-    "group": "Wollaston",
-    "area": "Northampton",
-    "careersUrl": "",
-    "openRoles": 0,
-    "note": "30 Nov 06:31: only expired agency listings.",
-    "lastChecked": "2026-11-30T06:52:13Z"
-  },
-  {
-    "id": "parkway-vw-kettering",
-    "name": "Parkway Volkswagen Kettering",
-    "group": "Parkway",
-    "area": "Northampton",
-    "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
-    "openRoles": 0,
-    "note": "5 Dec 12:31: Retail Consultant 1486528 (£58k OTE, no sales experience needed) page loads but no date and no live list – not proved.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "grainger-letchworth",
-    "name": "Grainger Motor Group (Letchworth / Huntingdon / Royston)",
-    "group": "Grainger Motor Group",
-    "area": "Letchworth",
-    "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": 1,
-    "note": "5 Dec 12:31: Sales Executive (Huntingdon) still live on Grainger list; Royston Sales Exec roles also listed (Royston is beyond 45 min).",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "webuyanycar-biggleswade",
-    "name": "We Buy Any Car Biggleswade",
-    "group": "webuyanycar",
-    "area": "Biggleswade",
-    "careersUrl": "https://careers.webuyanycar.com",
-    "openRoles": 8,
-    "note": "5 Dec 12:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "gates-stevenage",
-    "name": "Gates (Frank G. Gates) Stevenage",
-    "group": "Gates Group",
-    "area": "Stevenage",
-    "careersUrl": "https://careers.gates.co.uk/jobs",
-    "openRoles": 0,
-    "note": "4 Dec 06:31: no BYD Stevenage sales listing found.",
-    "lastChecked": "2026-12-04T06:39:57Z"
-  },
-  {
-    "id": "allen-omoda-northampton",
-    "name": "Allen Motor Group – OMODA Northampton",
-    "group": "Allen Motor Group",
-    "area": "Northampton",
-    "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 1,
-    "note": "5 Dec 12:31: Sales Advisor – Northampton Omoda still live on Allen list.",
-    "lastChecked": "2026-12-05T12:45:24Z"
-  },
-  {
-    "id": "glyn-hopkin-st-albans",
-    "name": "Glyn Hopkin Chery St Albans",
-    "group": "Glyn Hopkin",
-    "area": "St Albans",
-    "careersUrl": "https://www.glynhopkin.com/careers/",
-    "openRoles": 0,
-    "note": "2 Dec 12:31: Chery St Albans Sales Advisor (£30–50k OTE, closes 31/01/2027) on Glyn Hopkin list – ~55 min, outside range.",
-    "lastChecked": "2026-12-02T13:06:31Z"
-  }
+ {
+  "id": "allen-chery-mk",
+  "name": "Allen Motor Group – Chery Milton Keynes",
+  "group": "Allen Motor Group",
+  "area": "Milton Keynes",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: no sales role for this site on Allen list.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "allen-ford-northampton",
+  "name": "Allen Motor Group – Ford Northampton",
+  "group": "Allen Motor Group",
+  "area": "Northampton",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: no sales role for this site on Allen list.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "allen-kia-mk",
+  "name": "Allen Motor Group – Kia Milton Keynes",
+  "group": "Allen Motor Group",
+  "area": "Milton Keynes",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: Sales Advisor – Kia PBV MK taken out: couldn't get a fresh copy of the page/list this run to prove it's still open.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "allen-maxus-northampton",
+  "name": "Allen Motor Group – MAXUS Northampton",
+  "group": "Allen Motor Group",
+  "area": "Northampton",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": 0,
+  "note": "2 Dec 06:31: Commercial Sales Advisor MAXUS Northampton still on Allen list but posted 15 Sep – over 30 days old, not added.",
+  "lastChecked": "2026-12-04T21:40:00Z"
+ },
+ {
+  "id": "allen-omoda-mk",
+  "name": "Allen Motor Group – OMODA Milton Keynes",
+  "group": "Allen Motor Group",
+  "area": "Milton Keynes",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: no sales role for this site on Allen list.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "auto-globe",
+  "name": "Auto Globe",
+  "group": "Independent",
+  "area": "Milton Keynes",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "bells-kia-northampton",
+  "name": "Bells Kia Northampton",
+  "group": "Bells Motor Group",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "bells-volvo-bedford",
+  "name": "Bells Volvo Bedford",
+  "group": "Bells Motor Group",
+  "area": "Bedford",
+  "careersUrl": "",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: Indeed shows Bells Sales Executive Bedford & Northampton (£20k basic / £50k+ OTE, 1–3 days old) but no employer listing found to prove it – not added.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "bells-volvo-northampton",
+  "name": "Bells Volvo Northampton",
+  "group": "Bells Motor Group",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "bf-cars",
+  "name": "B&F Cars Northampton",
+  "group": "Independent",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "bmw-bedford",
+  "name": "BMW Bedford",
+  "group": "Group 1 Automotive",
+  "area": "Bedford",
+  "careersUrl": "https://www.careers.group1auto.co.uk",
+  "openRoles": 0,
+  "note": "30 Nov 06:31: Group 1 Bedford Sales Exec (005544) expired.",
+  "lastChecked": "2026-11-30T06:52:13Z"
+ },
+ {
+  "id": "bmw-luton",
+  "name": "BMW Luton",
+  "group": "Sytner",
+  "area": "Luton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "5 Dec 12:31: only Sytner Luton Sales Exec ad found closed 2 Sep 2025 and needs car sales experience.",
+  "lastChecked": "2026-12-05T12:45:24Z"
+ },
+ {
+  "id": "carnet-bedford",
+  "name": "Carnet Bedford",
+  "group": "Independent",
+  "area": "Bedford",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No vacancies page or job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "crystal-motor-company",
+  "name": "Crystal Motor Company",
+  "group": "Independent",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "eagell-toyota-bedford",
+  "name": "Steven Eagell Toyota Bedford",
+  "group": "Steven Eagell",
+  "area": "Bedford",
+  "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
+  "openRoles": 0,
+  "note": "5 Dec 12:31: Eagell vacancies table empty.",
+  "lastChecked": "2026-12-05T12:45:24Z"
+ },
+ {
+  "id": "eagell-toyota-mk",
+  "name": "Steven Eagell Toyota Milton Keynes",
+  "group": "Steven Eagell",
+  "area": "Milton Keynes",
+  "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
+  "openRoles": 0,
+  "note": "5 Dec 12:31: Eagell vacancies table empty.",
+  "lastChecked": "2026-12-05T12:45:24Z"
+ },
+ {
+  "id": "eagell-toyota-northampton",
+  "name": "Steven Eagell Toyota Northampton",
+  "group": "Steven Eagell",
+  "area": "Northampton",
+  "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
+  "openRoles": 0,
+  "note": "5 Dec 12:31: Eagell vacancies table empty.",
+  "lastChecked": "2026-12-05T12:45:24Z"
+ },
+ {
+  "id": "eh-ford-bedford",
+  "name": "Evans Halshaw Ford Bedford",
+  "group": "Evans Halshaw",
+  "area": "Bedford",
+  "careersUrl": "https://careers.lithia.co.uk",
+  "openRoles": 0,
+  "note": "4 Dec 06:31: Service Advisor (23455) page has Apply Now but no date and no live list – not proved.",
+  "lastChecked": "2026-12-04T06:39:57Z"
+ },
+ {
+  "id": "eh-ford-mk",
+  "name": "Evans Halshaw Ford Milton Keynes",
+  "group": "Evans Halshaw",
+  "area": "Milton Keynes",
+  "careersUrl": "https://careers.lithia.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-19"
+ },
+ {
+  "id": "eh-vauxhall-bedford",
+  "name": "Evans Halshaw Vauxhall Bedford",
+  "group": "Evans Halshaw",
+  "area": "Bedford",
+  "careersUrl": "https://careers.lithia.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-19"
+ },
+ {
+  "id": "evans-halshaw-group",
+  "name": "Evans Halshaw (nearby group vacancies)",
+  "group": "Evans Halshaw",
+  "area": "Luton",
+  "careersUrl": "https://careers.lithia.co.uk",
+  "openRoles": 0,
+  "note": "5 Dec 06:31: no new nearby sales ads found (only Bedford Service Advisor and old MK Sales Administrator).",
+  "lastChecked": "2026-12-05T06:50:16Z"
+ },
+ {
+  "id": "fs-performance",
+  "name": "FS Performance",
+  "group": "Independent",
+  "area": "Luton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No vacancies page or job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "hampton-car-sales",
+  "name": "Hampton Car Sales",
+  "group": "Independent",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "jaguar-northampton",
+  "name": "Jaguar Northampton",
+  "group": "Sytner",
+  "area": "Northampton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "listers-honda-northampton",
+  "name": "Listers Honda Northampton",
+  "group": "Listers",
+  "area": "Northampton",
+  "careersUrl": "https://careers.listers.co.uk",
+  "openRoles": 0,
+  "note": "30 Nov 06:31: only Northampton role is Parts Supervisor.",
+  "lastChecked": "2026-11-30T06:52:13Z"
+ },
+ {
+  "id": "lr-northampton",
+  "name": "Land Rover Northampton",
+  "group": "Sytner",
+  "area": "Northampton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "marshall-lr-bedford",
+  "name": "Marshall Land Rover Bedford",
+  "group": "Marshall Motor Group",
+  "area": "Bedford",
+  "careersUrl": "https://careers.marshall.co.uk",
+  "openRoles": 0,
+  "note": "30 Nov 06:31: no Land Rover Bedford Sales Exec found; only management roles.",
+  "lastChecked": "2026-11-30T06:52:13Z"
+ },
+ {
+  "id": "marshall-volvo-mk",
+  "name": "Marshall Volvo Milton Keynes",
+  "group": "Marshall Motor Group",
+  "area": "Milton Keynes",
+  "careersUrl": "https://careers.marshall.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-16"
+ },
+ {
+  "id": "marshall-vw-mk",
+  "name": "Marshall Volkswagen Milton Keynes",
+  "group": "Marshall Motor Group",
+  "area": "Milton Keynes",
+  "careersUrl": "https://careers.marshall.co.uk",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: no MK sales role on page 1 of Marshall search; Letchworth VW Sales Exec (6971) added.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "mb-milton-keynes",
+  "name": "Mercedes-Benz of Milton Keynes",
+  "group": "Sytner",
+  "area": "Milton Keynes",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "mb-northampton",
+  "name": "Mercedes-Benz of Northampton",
+  "group": "Sytner",
+  "area": "Northampton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "mini-luton",
+  "name": "MINI Luton",
+  "group": "Sytner",
+  "area": "Luton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "motorvogue-bedford",
+  "name": "Motorvogue Bedford",
+  "group": "Motorvogue",
+  "area": "Bedford",
+  "careersUrl": "",
+  "openRoles": "1",
+  "note": "5 Dec 17:31: Sales Executive (Bedford) live on Motorvogue site, no experience needed, closes 31/12/2026 – added.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "motorvogue-northampton",
+  "name": "Motorvogue Northampton",
+  "group": "Motorvogue",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "nmj-motorhouse",
+  "name": "NMJ Motorhouse",
+  "group": "Independent",
+  "area": "Milton Keynes",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "parkway-vw-northampton",
+  "name": "Parkway Volkswagen Northampton",
+  "group": "Parkway",
+  "area": "Northampton",
+  "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
+  "openRoles": 0,
+  "note": "23 Nov 06:31: careers site couldn't be opened; only technician/apprentice ads seen.",
+  "lastChecked": "2026-11-23"
+ },
+ {
+  "id": "perrys-mk",
+  "name": "Perrys Motor Sales",
+  "group": "Perrys",
+  "area": "Milton Keynes",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "30 Nov 06:31: Used Car Sales Exec MK (877526) closed 23/06/2026; nothing current.",
+  "lastChecked": "2026-11-30T06:52:13Z"
+ },
+ {
+  "id": "richard-sanders-renault",
+  "name": "Richard Sanders Renault",
+  "group": "Independent",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "Has run car sales apprenticeships before. None open now",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "sm-specialist-cars",
+  "name": "SM Specialist Cars",
+  "group": "Independent",
+  "area": "Bedford",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "No vacancies page or job ads found",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "smart-milton-keynes",
+  "name": "smart of Milton Keynes",
+  "group": "Sytner",
+  "area": "Milton Keynes",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "",
+  "lastChecked": "2026-11-14"
+ },
+ {
+  "id": "stratstone-exotics",
+  "name": "Stratstone Exotics",
+  "group": "Stratstone",
+  "area": "Milton Keynes",
+  "careersUrl": "https://careers.stratstone.com",
+  "openRoles": 0,
+  "note": "Only aftersales/parts roles in MK right now",
+  "lastChecked": "2026-11-11"
+ },
+ {
+  "id": "sytner-select-northampton",
+  "name": "Sytner Select Northampton",
+  "group": "Sytner",
+  "area": "Northampton",
+  "careersUrl": "https://jobs.sytner.co.uk",
+  "openRoles": 0,
+  "note": "3 Dec 17:31: no nearby Sytner sales/trainee ads proved open (only closed High Wycombe/Coventry trainee ads).",
+  "lastChecked": "2026-12-03T17:50:03Z"
+ },
+ {
+  "id": "thurlow-nunn-vauxhall-luton",
+  "name": "Thurlow Nunn Vauxhall Luton",
+  "group": "Thurlow Nunn",
+  "area": "Luton",
+  "careersUrl": "https://careers.thurlownunn.co.uk/jobs",
+  "openRoles": 0,
+  "note": "2 Dec 12:31: only an old Northampton Sales Consultant ad (Aug) – too old.",
+  "lastChecked": "2026-12-02T13:06:31Z"
+ },
+ {
+  "id": "wollaston-bmw",
+  "name": "Wollaston BMW",
+  "group": "Wollaston",
+  "area": "Northampton",
+  "careersUrl": "",
+  "openRoles": 0,
+  "note": "30 Nov 06:31: only expired agency listings.",
+  "lastChecked": "2026-11-30T06:52:13Z"
+ },
+ {
+  "id": "parkway-vw-kettering",
+  "name": "Parkway Volkswagen Kettering",
+  "group": "Parkway",
+  "area": "Northampton",
+  "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
+  "openRoles": 0,
+  "note": "5 Dec 12:31: Retail Consultant 1486528 (£58k OTE, no sales experience needed) page loads but no date and no live list – not proved.",
+  "lastChecked": "2026-12-05T12:45:24Z"
+ },
+ {
+  "id": "grainger-letchworth",
+  "name": "Grainger Motor Group (Letchworth / Huntingdon / Royston)",
+  "group": "Grainger Motor Group",
+  "area": "Letchworth",
+  "careersUrl": "https://www.graingermotorgroup.com/careers",
+  "openRoles": "1",
+  "note": "5 Dec 17:31: Sales Executive (Huntingdon) still live on Grainger list.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "webuyanycar-biggleswade",
+  "name": "We Buy Any Car Biggleswade",
+  "group": "webuyanycar",
+  "area": "Biggleswade",
+  "careersUrl": "https://careers.webuyanycar.com",
+  "openRoles": "8",
+  "note": "5 Dec 17:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "gates-stevenage",
+  "name": "Gates (Frank G. Gates) Stevenage",
+  "group": "Gates Group",
+  "area": "Stevenage",
+  "careersUrl": "https://careers.gates.co.uk/jobs",
+  "openRoles": 0,
+  "note": "4 Dec 06:31: no BYD Stevenage sales listing found.",
+  "lastChecked": "2026-12-04T06:39:57Z"
+ },
+ {
+  "id": "allen-omoda-northampton",
+  "name": "Allen Motor Group – OMODA Northampton",
+  "group": "Allen Motor Group",
+  "area": "Northampton",
+  "careersUrl": "https://allenmotorgroup.teamtailor.com/",
+  "openRoles": "0",
+  "note": "5 Dec 17:31: Sales Advisor – Northampton Omoda page loads but Allen list couldn't be freshly re-checked – taken out for now.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ },
+ {
+  "id": "glyn-hopkin-st-albans",
+  "name": "Glyn Hopkin Chery St Albans",
+  "group": "Glyn Hopkin",
+  "area": "St Albans",
+  "careersUrl": "https://www.glynhopkin.com/careers/",
+  "openRoles": 0,
+  "note": "2 Dec 12:31: Chery St Albans Sales Advisor (£30–50k OTE, closes 31/01/2027) on Glyn Hopkin list – ~55 min, outside range.",
+  "lastChecked": "2026-12-02T13:06:31Z"
+ },
+ {
+  "id": "marshall-vw-letchworth",
+  "name": "Marshall Volkswagen Letchworth",
+  "group": "Marshall Motor Group",
+  "area": "Letchworth",
+  "careersUrl": "https://careers.marshall.co.uk",
+  "openRoles": "1",
+  "note": "5 Dec 17:31: found in nearby sweep – Sales Executive (6971) £27k basic added.",
+  "lastChecked": "2026-12-05T17:45:58Z"
+ }
 ]
