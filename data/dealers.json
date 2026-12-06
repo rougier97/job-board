@@ -25,9 +25,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "5 Dec 17:31: Sales Advisor – Kia PBV MK taken out: couldn't get a fresh copy of the page/list this run to prove it's still open.",
-    "lastChecked": "2026-12-05T17:45:58Z"
+    "openRoles": 1,
+    "note": "6 Dec 12:31: Sales Advisor – Kia PBV MK page live and on Allen jobs list – back in PLAN.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -116,8 +116,8 @@
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": "0",
-    "note": "6 Dec 06:31: only the closed Sytner Luton Sales Exec ad (closed 2 Sep 2025).",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "6 Dec 12:31: only closed 2025 Sytner ads (Luton, MB Bedford) found.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "carnet-bedford",
@@ -286,8 +286,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": "0",
-    "note": "6 Dec 06:31: Car Sales Exec 5109 page only a stored copy with no apply button/date – not proved.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "6 Dec 12:31: Marshall pages only came back as stored copies with no apply button – not proved.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "mb-milton-keynes",
@@ -326,8 +326,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "5 Dec 19:31: Sales Executive (Bedford) taken out – couldn't reach the Motorvogue page this run to re-prove it's open.",
-    "lastChecked": "2026-12-05T19:43:45Z"
+    "note": "6 Dec 12:31: Motorvogue's own page couldn't be reached; only old agency copies – not re-proved.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -416,8 +416,8 @@
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "3 Dec 17:31: no nearby Sytner sales/trainee ads proved open (only closed High Wycombe/Coventry trainee ads).",
-    "lastChecked": "2026-12-03T17:50:03Z"
+    "note": "6 Dec 12:31: only closed 2025 Sytner ads (Luton, MB Bedford) found.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
@@ -455,9 +455,9 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": "1",
+    "openRoles": 1,
     "note": "6 Dec 06:31: Sales Executive (Huntingdon) still live on Grainger list; other sales roles are Royston/Cambridge/Ely (Senior or further away).",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -465,9 +465,9 @@
     "group": "webuyanycar",
     "area": "Biggleswade",
     "careersUrl": "https://careers.webuyanycar.com",
-    "openRoles": "8",
-    "note": "6 Dec 06:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "openRoles": 8,
+    "note": "6 Dec 12:31: 8 Sales Executive roles nearby still live – Bedford (5014, 5023), Luton, Letchworth, Stevenage, Northampton, Kettering, Corby.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "gates-stevenage",
@@ -485,9 +485,9 @@
     "group": "Allen Motor Group",
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "5 Dec 17:31: Sales Advisor – Northampton Omoda page loads but Allen list couldn't be freshly re-checked – taken out for now.",
-    "lastChecked": "2026-12-05T17:45:58Z"
+    "openRoles": 0,
+    "note": "6 Dec 12:31: Sales Advisor – Northampton Omoda on Allen list but its page only came back as yesterday's stored copy – not re-proved.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   },
   {
     "id": "glyn-hopkin-st-albans",
@@ -506,7 +506,7 @@
     "area": "Letchworth",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": "0",
-    "note": "6 Dec 06:31: Sales Executive (6971) not found again; Marshall list unreachable.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "6 Dec 12:31: Marshall pages only came back as stored copies with no apply button – not proved.",
+    "lastChecked": "2026-12-06T12:45:17Z"
   }
 ]
