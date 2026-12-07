@@ -26,8 +26,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "7 Dec 06:31: Sales Advisor – Kia PBV MK still shows on Allen list but pages only came back as 6 Dec stored copies – not re-proved, not added back.",
-    "lastChecked": "2026-12-07T06:49:42Z"
+    "note": "7 Dec 12:31: Sales Advisor – Kia PBV MK only came back as a stored copy (6 Dec) – not proven live this run.",
+    "lastChecked": "2026-12-07T12:59:58Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -446,8 +446,8 @@
     "area": "Northampton",
     "careersUrl": "https://careers.parkwayvolkswagen.co.uk",
     "openRoles": 0,
-    "note": "5 Dec 12:31: Retail Consultant 1486528 (£58k OTE, no sales experience needed) page loads but no date and no live list – not proved.",
-    "lastChecked": "2026-12-05T12:45:24Z"
+    "note": "7 Dec 12:31: Retail Consultant 1486528 page only a stored copy with no apply form loading – not proven.",
+    "lastChecked": "2026-12-07T12:59:58Z"
   },
   {
     "id": "grainger-letchworth",
@@ -456,8 +456,8 @@
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
     "openRoles": 1,
-    "note": "7 Dec 06:31: Sales Executive (Huntingdon) still live on Grainger list; other sales roles Cambridge/Ely/Royston/Duxford are further away.",
-    "lastChecked": "2026-12-07T06:49:42Z"
+    "note": "7 Dec 12:31: Sales Executive (Huntingdon) still live on Grainger list; other sales roles Cambridge/Royston/Ely/Duxford are further out or senior.",
+    "lastChecked": "2026-12-07T12:59:58Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -466,8 +466,8 @@
     "area": "Biggleswade",
     "careersUrl": "https://careers.webuyanycar.com",
     "openRoles": 4,
-    "note": "7 Dec 09:31: 4 Sales Executive roles nearby re-proved – Bedford (5014, 5023), Corby, Cambridge/Haverhill. Luton, Letchworth, Stevenage, Northampton and Kettering couldn't be re-proved this run (pages unreachable) – taken out, not confirmed closed.",
-    "lastChecked": "2026-12-07T09:44:03Z"
+    "note": "7 Dec 12:31: 4 Sales Executive roles nearby re-proved – Bedford (5014, 5023), Corby (5021), Cambridge (5034). Luton/Letchworth/Stevenage/Northampton/Kettering pages not reachable this run.",
+    "lastChecked": "2026-12-07T12:59:58Z"
   },
   {
     "id": "gates-stevenage",
