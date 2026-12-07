@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 1,
-    "note": "7 Dec 17:31: Sales Executive (Bedford) live with form, closes 31/12/2026, on Motorvogue careers list – back in PLAN.",
-    "lastChecked": "2026-12-07T18:05:00Z"
+    "openRoles": 0,
+    "note": "7 Dec 19:31: Sales Executive (Bedford) taken out of PLAN – listing page couldn't be fetched this run to re-prove it (not confirmed closed; Indeed alert still showed it today).",
+    "lastChecked": "2026-12-07T19:50:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -457,7 +457,7 @@
     "careersUrl": "https://www.graingermotorgroup.com/careers",
     "openRoles": 1,
     "note": "7 Dec 17:31: Sales Executive (Huntingdon) still live on Grainger list; other sales roles Cambridge/Royston/Ely etc.",
-    "lastChecked": "2026-12-07T18:05:00Z"
+    "lastChecked": "2026-12-07T19:50:00Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -467,7 +467,7 @@
     "careersUrl": "https://careers.webuyanycar.com",
     "openRoles": 2,
     "note": "7 Dec 17:31: Bedford 5023 and Cambridge 5034 both re-proved (page live + on vacancy search).",
-    "lastChecked": "2026-12-07T18:05:00Z"
+    "lastChecked": "2026-12-07T19:50:00Z"
   },
   {
     "id": "gates-stevenage",
