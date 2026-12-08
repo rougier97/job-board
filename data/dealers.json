@@ -456,8 +456,8 @@
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
     "openRoles": 1,
-    "note": "7 Dec 17:31: Sales Executive (Huntingdon) still live on Grainger list; other sales roles Cambridge/Royston/Ely etc.",
-    "lastChecked": "2026-12-07T19:50:00Z"
+    "note": "8 Dec 07:31: Sales Executive (Huntingdon) still live on Grainger BYD careers list.",
+    "lastChecked": "2026-12-08T07:50:00Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -465,9 +465,9 @@
     "group": "webuyanycar",
     "area": "Biggleswade",
     "careersUrl": "https://careers.webuyanycar.com",
-    "openRoles": 2,
-    "note": "7 Dec 17:31: Bedford 5023 and Cambridge 5034 both re-proved (page live + on vacancy search).",
-    "lastChecked": "2026-12-07T19:50:00Z"
+    "openRoles": 1,
+    "note": "8 Dec 07:31: Cambridge 5034 re-proved; Bedford 5023 not on any live list and page couldn't be fetched, so taken out.",
+    "lastChecked": "2026-12-08T07:50:00Z"
   },
   {
     "id": "gates-stevenage",
