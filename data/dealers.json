@@ -25,9 +25,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": 0,
-    "note": "8 Dec 17:31: Sales Advisor – Kia PBV MK (£23.4k / £40k OTE) only came back as a stored copy (6–7 Dec) – not provable this run.",
-    "lastChecked": "2026-12-08T17:58:00Z"
+    "openRoles": "0",
+    "note": "9 Dec 12:31: Sales Advisor – Kia PBV MK (£23.4k / £40k OTE) still only a stored copy (6–7 Dec), not re-provable live.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -115,9 +115,9 @@
     "group": "Sytner",
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "9 Dec 06:31: only closed Sytner Luton ads found (Brand Expert closed 10 May 2026).",
-    "lastChecked": "2026-12-09T06:48:12Z"
+    "openRoles": "0",
+    "note": "9 Dec 12:31: only closed Sytner Luton Sales Exec (closed Sep 2025) found.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "carnet-bedford",
@@ -146,8 +146,8 @@
     "area": "Bedford",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": "0",
-    "note": "6 Dec 06:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "9 Dec 12:31: Eagell vacancies table empty.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "eagell-toyota-mk",
@@ -156,8 +156,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": "0",
-    "note": "6 Dec 06:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "9 Dec 12:31: Eagell vacancies table empty.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "eagell-toyota-northampton",
@@ -166,8 +166,8 @@
     "area": "Northampton",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": "0",
-    "note": "6 Dec 06:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "9 Dec 12:31: Eagell vacancies table empty.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "eh-ford-bedford",
@@ -206,8 +206,8 @@
     "area": "Luton",
     "careersUrl": "https://careers.lithia.co.uk",
     "openRoles": "0",
-    "note": "6 Dec 06:31: only old/undated Lithia ads nearby (Hitchin Audi Sales Exec 21459 undated, no live list) – not added.",
-    "lastChecked": "2026-12-06T06:49:59Z"
+    "note": "9 Dec 12:31: EH Ford Bedford CV Sales Exec ad is from April; MK Sales Administrator undated stored copy – not provable.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "fs-performance",
@@ -285,9 +285,9 @@
     "group": "Marshall Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://careers.marshall.co.uk",
-    "openRoles": 0,
-    "note": "8 Dec 17:31: Car Sales Exec (5109, £27k / £50k+ OTE) only a stored copy with no apply button – not provable.",
-    "lastChecked": "2026-12-08T17:58:00Z"
+    "openRoles": "0",
+    "note": "9 Dec 12:31: Marshall pages only came back as stored copies (Loughton/Harlow/Ashford); nothing nearby provable.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "mb-milton-keynes",
@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 0,
-    "note": "7 Dec 19:31: Sales Executive (Bedford) taken out of PLAN – listing page couldn't be fetched this run to re-prove it (not confirmed closed; Indeed alert still showed it today).",
-    "lastChecked": "2026-12-07T19:50:00Z"
+    "openRoles": "0",
+    "note": "9 Dec 12:31: still on Indeed alerts, but no listing page could be opened to prove it.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -415,9 +415,9 @@
     "group": "Sytner",
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": 0,
-    "note": "6 Dec 12:31: only closed 2025 Sytner ads (Luton, MB Bedford) found.",
-    "lastChecked": "2026-12-06T12:45:17Z"
+    "openRoles": "0",
+    "note": "9 Dec 12:31: only closed 2025 Sytner ads (Luton, MB Bedford) found.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
@@ -455,9 +455,9 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": 1,
-    "note": "9 Dec 06:31: Huntingdon Sales Executive still live on Grainger BYD list. Royston/Cambridge are Senior or 2-yrs-experience roles – not added.",
-    "lastChecked": "2026-12-09T06:48:12Z"
+    "openRoles": "1",
+    "note": "9 Dec 12:31: Huntingdon Sales Executive still live on Grainger BYD list. Nearby Cambridge roles are Sales Exec/Senior (need experience); nothing in Bedford/St Neots.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "webuyanycar-biggleswade",
@@ -465,9 +465,9 @@
     "group": "webuyanycar",
     "area": "Biggleswade",
     "careersUrl": "https://careers.webuyanycar.com",
-    "openRoles": 1,
-    "note": "9 Dec 06:31: Cambridge/Haverhill Sales Executive (5034) re-proved – page live and listed on careers home; no other nearby wbac roles listed.",
-    "lastChecked": "2026-12-09T06:48:12Z"
+    "openRoles": "1",
+    "note": "9 Dec 12:31: Cambridge/Haverhill Sales Executive (5034) re-proved – page live and listed on careers home. No Bedford/Luton/Northampton/MK vacancy listed.",
+    "lastChecked": "2026-12-09T12:39:19Z"
   },
   {
     "id": "gates-stevenage",
