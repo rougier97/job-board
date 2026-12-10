@@ -76,8 +76,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": "0",
-    "note": "10 Dec 06:31: no Bells Sales Executive listing page could be opened to prove it.",
-    "lastChecked": "2026-12-10T06:43:32Z"
+    "note": "10 Dec 12:31: no Bells Sales Executive listing page could be opened to prove it.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "bells-volvo-northampton",
@@ -116,8 +116,8 @@
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": "0",
-    "note": "9 Dec 17:31: Sytner campaign pages show no live nearby vacancies.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "note": "10 Dec 12:31: Sytner Luton Sales Executive page only a stored copy (closed Sep 2025, needs car sales experience).",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "carnet-bedford",
@@ -206,8 +206,8 @@
     "area": "Luton",
     "careersUrl": "https://careers.lithia.co.uk",
     "openRoles": "0",
-    "note": "10 Dec 06:31: MK Audi Sales Exec (Lithia, £22k/£50k OTE) only a stored jobs24 copy from Aug; nothing provable nearby.",
-    "lastChecked": "2026-12-10T06:43:32Z"
+    "note": "10 Dec 12:31: no live nearby sales vacancy found on Lithia search results.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "fs-performance",
@@ -246,8 +246,8 @@
     "area": "Northampton",
     "careersUrl": "https://careers.listers.co.uk",
     "openRoles": "0",
-    "note": "9 Dec 17:31: Trainee Car Sales Exec (Honda Northampton) and Car Sales Exec (Listers U Northampton) both say \"vacancy now closed\".",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "note": "10 Dec 12:31: Honda Northampton Car Sales Exec (33236) says \"vacancy now closed\"; other Listers ads expired.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "lr-northampton",
@@ -286,8 +286,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": "0",
-    "note": "10 Dec 06:31: Car Sales Executive (5109, £27k/£50k+ OTE) only a stored copy with no apply button or date, and asks for previous sales experience – not proved, not added.",
-    "lastChecked": "2026-12-10T06:43:32Z"
+    "note": "10 Dec 12:31: Marshall pages only stored copies with no apply button (Harlow/Ashford roles, need sales experience) – nothing nearby proved.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "mb-milton-keynes",
@@ -326,8 +326,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": "0",
-    "note": "10 Dec 06:31: still on Indeed alerts but no live listing page could be opened to prove it.",
-    "lastChecked": "2026-12-10T06:43:32Z"
+    "note": "10 Dec 12:31: still on Indeed alerts; only an old copy (closed 31/07/2025) could be opened – not proved.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -455,9 +455,9 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": "1",
-    "note": "10 Dec 06:31: Huntingdon Sales Executive still live on Grainger BYD list (page + apply form). Royston/Cambridge/Duxford sales roles still listed but too far or senior. Nothing in Bedford/St Neots.",
-    "lastChecked": "2026-12-10T06:43:32Z"
+    "openRoles": 1,
+    "note": "10 Dec 12:31: Huntingdon Sales Executive still live on Grainger BYD list (page + apply form). Cambridge Sales Exec (177) on list but its page could not be opened to prove it.",
+    "lastChecked": "2026-12-10T12:49:22Z"
   },
   {
     "id": "webuyanycar-biggleswade",
