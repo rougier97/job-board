@@ -455,9 +455,9 @@
     "group": "Grainger Motor Group",
     "area": "Letchworth",
     "careersUrl": "https://www.graingermotorgroup.com/careers",
-    "openRoles": 1,
-    "note": "10 Dec 12:31: Huntingdon Sales Executive still live on Grainger BYD list (page + apply form). Cambridge Sales Exec (177) on list but its page could not be opened to prove it.",
-    "lastChecked": "2026-12-10T12:49:22Z"
+    "openRoles": 0,
+    "note": "10 Dec 13:31: Huntingdon Sales Executive removed – page only gave a cached copy with no apply button and it was missing from the live BYD/Omoda/Jaecoo careers lists, so it couldn't be proved open.",
+    "lastChecked": "2026-12-10T13:50:00Z"
   },
   {
     "id": "webuyanycar-biggleswade",
