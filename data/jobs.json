@@ -1,5 +1,65 @@
 [
   {
+    "id": "motorvogue-bedford-sales-executive-1211",
+    "title": "Sales Executive (Bedford)",
+    "company": "Motorvogue",
+    "town": "Bedford",
+    "driveMins": 10,
+    "pay": "£25,000 basic / £40,000 realistic OTE (uncapped, up to £50k) + company car",
+    "type": "vacancy",
+    "noExperienceOk": true,
+    "found": "2026-12-11",
+    "link": "https://www.motorvogue.co.uk/recruitment/sales-exec-bedford/",
+    "applyUrl": "https://www.motorvogue.co.uk/recruitment/sales-exec-bedford/",
+    "applyEmail": "",
+    "fit": "Right on your doorstep in Bedford, and the ad says plainly you don't need car sales or even sales experience – they train you. Closes 31 Dec 2026.",
+    "desc": "Sell cars across Motorvogue's brands (Fiat, Jeep, Alfa Romeo, CUPRA, SEAT, Hyundai, Peugeot, Citroen, Omoda & Jaecoo, Geely and more) at the Bedford site. Build customer relationships, prospect by phone, keep the enquiry database up to date, complete manufacturer training and keep showroom standards high. They want customer service, negotiation and communication skills, the ability to work under pressure and a full licence with no more than 6 points. Full-time, about 5.5 days including weekends. Company car, pension, birthday off.",
+    "cover": "Hi Motorvogue recruitment team,\n\nI'd like to apply for the Sales Executive role at your Bedford site. My CV is attached.\n\nI live in Bedford and work at BCA, handling dealership drop-offs and collections, MOT and service movements, vehicle preparation and customer handovers, so I'm around dealerships and their customers every day.\n\nBefore that I worked in sales at Curve Media, finding my own leads by phone and email and closing premium packages with business owners and sports and music representatives. I haven't sold cars yet, but I'm used to prospecting by phone, following up and closing, and I'm keen to learn your brands and the full sales process with your training.\n\nKind regards,\nRougier Williams\n07407 433797",
+    "prep": "30-SECOND PITCH\nI'm Bedford-based and work at BCA with dealerships every day – drop-offs, MOT and service movements, prep and handovers. Before that I sold premium advertising packages at Curve Media from cold calls and emails. I haven't sold cars yet, but I can prospect, follow up and close, and I want to learn properly with Motorvogue.\n\nLIKELY QUESTIONS\n• Why car sales? You love the cars and dealership side at BCA and sales is where you want a career.\n• Tell me about a sale you closed. Use a real Curve Media deal: lead, objection, close.\n• How would you prospect by phone? Call past enquiries and service customers, find their needs, book an appointment or test drive.\n• Can you work weekends? 5.5 days incl. weekends – say yes if you can.\n• How do you handle pressure and targets? Curve Media was target-driven; you managed your own pipeline.\n• Which brand would you pick to sell and why?\n\nASK THEM\n• Which brands are sold at the Bedford site, and what manufacturer training comes first?\n• How do new sales executives get leads in the first few months?\n\nRESEARCH\nMotorvogue's Bedford brands and current offers; their 6 sites; one model per brand you could talk about.",
+    "checked": "2026-12-11T18:05:00Z",
+    "checkNote": "Page live with application form (closes 31/12/2026) + listed on Motorvogue recruitment page",
+    "cv": {
+      "profile": [
+        "Sales professional with a track record at Curve Media, generating new business through cold calling, targeted email and direct prospecting, and closing premium promotional packages with business owners and sports and music representatives.",
+        "Bedford-based and now working at BCA with dealerships every day on drop-offs and collections, MOT and service movements, vehicle preparation and customer handovers. Keen to join Motorvogue Bedford as a Sales Executive and learn the full car sales process through manufacturer training."
+      ],
+      "skills": [
+        "Phone prospecting & follow-up",
+        "Closing & negotiation",
+        "Automotive customer service",
+        "Customer handovers",
+        "Dealership communication",
+        "Vehicle presentation",
+        "Relationship building",
+        "Working under pressure",
+        "Full UK driving licence"
+      ],
+      "objective": "To join Motorvogue as a Sales Executive in Bedford, using my sales and dealership experience to build a long-term career in car sales.",
+      "order": {
+        "BCA": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ],
+        "Curve Media": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ]
+      },
+      "changes": [
+        "Profile leads with phone prospecting, which the role asks for",
+        "Negotiation and working under pressure added to skills",
+        "Objective names Motorvogue Bedford"
+      ]
+    }
+  },
+  {
     "id": "glyn-hopkin-mk-sales-advisor",
     "title": "Sales Advisor (Nissan) — send your CV",
     "company": "Glyn Hopkin Group",

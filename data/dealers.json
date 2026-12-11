@@ -286,8 +286,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://careers.marshall.co.uk",
     "openRoles": "0",
-    "note": "11 Dec 12:31: no Marshall nearby sales listing found in search; careers site not reachable.",
-    "lastChecked": "2026-12-11T12:50:00Z"
+    "note": "11 Dec 17:31: only old Marshall vacancy ids (4438/4635/5109) in search – nothing new provable.",
+    "lastChecked": "2026-12-11T18:05:00Z"
   },
   {
     "id": "mb-milton-keynes",
@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 0,
-    "note": "11 Dec 12:31: still in Indeed alerts (Sales Executive Bedford, up to £50k) but no listing page could be opened to prove it – not added.",
-    "lastChecked": "2026-12-11T12:50:00Z"
+    "openRoles": 1,
+    "note": "11 Dec 17:31: Sales Executive (Bedford) page live with form, closes 31/12/2026, on Motorvogue recruitment list – added back. Dunstable ad now redirects to careers index.",
+    "lastChecked": "2026-12-11T18:05:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -416,8 +416,8 @@
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "11 Dec 06:31: Sytner vacancy 8669 page and Reed both failed to load – still not provable.",
-    "lastChecked": "2026-12-11T06:50:00Z"
+    "note": "11 Dec 17:31: Sytner vacancy 8669 page still fails to load – not provable.",
+    "lastChecked": "2026-12-11T18:05:00Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
