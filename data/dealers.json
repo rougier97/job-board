@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 1,
-    "note": "11 Dec 17:31: Sales Executive (Bedford) page live with form, closes 31/12/2026, on Motorvogue recruitment list – added back. Dunstable ad now redirects to careers index.",
-    "lastChecked": "2026-12-11T18:05:00Z"
+    "openRoles": 0,
+    "note": "11 Dec 21:31: Sales Executive (Bedford) removed from PLAN – Motorvogue site couldn't be reached to re-prove it this run (it was live with form, closes 31/12/2026, at 17:31). Re-check on next run; Indeed still advertising it.",
+    "lastChecked": "2026-12-11T22:05:00Z"
   },
   {
     "id": "motorvogue-northampton",
