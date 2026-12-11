@@ -25,9 +25,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "9 Dec 17:31: Allen live list has 5 jobs (Brentwood, Rayleigh, Warwick) – nothing in MK/Northampton.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "openRoles": 0,
+    "note": "11 Dec 06:31: Allen list (stored copy 9 Dec) has 5 jobs in Brentwood, Rayleigh, Warwick – nothing in MK/Northampton.",
+    "lastChecked": "2026-12-11T06:50:00Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -75,9 +75,9 @@
     "group": "Bells Motor Group",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": "0",
-    "note": "10 Dec 12:31: no Bells Sales Executive listing page could be opened to prove it.",
-    "lastChecked": "2026-12-10T12:49:22Z"
+    "openRoles": 0,
+    "note": "11 Dec 06:31: Indeed search still shows Bells 'Sales Executive' Bedford MK41 (£20k basic / £55k+ OTE) but the listing page was rate-limited and no Bells careers page could be opened – not proved.",
+    "lastChecked": "2026-12-11T06:50:00Z"
   },
   {
     "id": "bells-volvo-northampton",
@@ -315,9 +315,9 @@
     "group": "Sytner",
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "10 Dec 17:31: Reed 'MINI Sales Executive' Luton (reed 57661696, £20k basic / £45k OTE, customer service background OK) still live with Apply button, but no closing date on the page and Sytner's own careers site wouldn't load – not added. Retry.",
-    "lastChecked": "2026-12-10T17:48:57Z"
+    "openRoles": 0,
+    "note": "11 Dec 06:31: Reed and Sytner careers pages wouldn't load (only a 2025 BMW Luton copy came back) – not proved.",
+    "lastChecked": "2026-12-11T06:50:00Z"
   },
   {
     "id": "motorvogue-bedford",
@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": "0",
-    "note": "10 Dec 12:31: still on Indeed alerts; only an old copy (closed 31/07/2025) could be opened – not proved.",
-    "lastChecked": "2026-12-10T12:49:22Z"
+    "openRoles": 0,
+    "note": "11 Dec 06:31: still on Indeed search/alerts (Sales Executive Bedford, up to £50k OTE) but no listing page could be opened to prove it – not added.",
+    "lastChecked": "2026-12-11T06:50:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -415,9 +415,9 @@
     "group": "Sytner",
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "10 Dec 17:31: Reed 'Sales Executive' Sytner Select Northampton (reed 57664885, £44,380 OTE) live with Apply button and also on CV-Library's Sytner list, but no closing date and Sytner vacancy 8669 page failed to load – not added. Retry.",
-    "lastChecked": "2026-12-10T17:48:57Z"
+    "openRoles": 0,
+    "note": "11 Dec 06:31: Sytner vacancy 8669 page and Reed both failed to load – still not provable.",
+    "lastChecked": "2026-12-11T06:50:00Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
