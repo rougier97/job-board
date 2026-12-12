@@ -5,9 +5,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "9 Dec 17:31: no MK/Northampton roles on Allen live list.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "openRoles": 0,
+    "note": "12 Dec 06:31: Allen list has no MK/Northampton roles.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "allen-ford-northampton",
@@ -15,9 +15,9 @@
     "group": "Allen Motor Group",
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "9 Dec 17:31: no MK/Northampton roles on Allen live list.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "openRoles": 0,
+    "note": "12 Dec 06:31: Allen list has no MK/Northampton roles.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "allen-kia-mk",
@@ -26,8 +26,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "11 Dec 12:31: Allen careers list couldn't be opened this run – nothing new provable.",
-    "lastChecked": "2026-12-11T12:50:00Z"
+    "note": "12 Dec 06:31: Allen live list (stored copy) has no MK/Northampton roles.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -45,9 +45,9 @@
     "group": "Allen Motor Group",
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
-    "openRoles": "0",
-    "note": "9 Dec 17:31: no MK/Northampton roles on Allen live list.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "openRoles": 0,
+    "note": "12 Dec 06:31: Allen list has no MK/Northampton roles.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "auto-globe",
@@ -76,8 +76,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "11 Dec 06:31: Indeed search still shows Bells 'Sales Executive' Bedford MK41 (£20k basic / £55k+ OTE) but the listing page was rate-limited and no Bells careers page could be opened – not proved.",
-    "lastChecked": "2026-12-11T06:50:00Z"
+    "note": "12 Dec 06:31: no Bells careers page or live listing could be opened – not proved.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "bells-volvo-northampton",
@@ -145,9 +145,9 @@
     "group": "Steven Eagell",
     "area": "Bedford",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-    "openRoles": "0",
-    "note": "9 Dec 17:31: Eagell vacancies table empty.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "openRoles": 0,
+    "note": "12 Dec 06:31: careers page lists no vacancies; Workday site linked. Speculative approach still valid.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "eagell-toyota-mk",
@@ -205,9 +205,9 @@
     "group": "Evans Halshaw",
     "area": "Luton",
     "careersUrl": "https://careers.lithia.co.uk",
-    "openRoles": "0",
-    "note": "10 Dec 12:31: no live nearby sales vacancy found on Lithia search results.",
-    "lastChecked": "2026-12-10T12:49:22Z"
+    "openRoles": 0,
+    "note": "12 Dec 06:31: no nearby sales vacancy found on Lithia search results.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "fs-performance",
@@ -326,8 +326,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "11 Dec 21:31: Sales Executive (Bedford) removed from PLAN – Motorvogue site couldn't be reached to re-prove it this run (it was live with form, closes 31/12/2026, at 17:31). Re-check on next run; Indeed still advertising it.",
-    "lastChecked": "2026-12-11T22:05:00Z"
+    "note": "12 Dec 06:31: Sales Executive (Bedford) still on Motorvogue's careers page (closes 31/12/2026, no experience needed) but the site only returned last night's stored copy – couldn't prove it live this run, not re-added.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -416,8 +416,8 @@
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "11 Dec 17:31: Sytner vacancy 8669 page still fails to load – not provable.",
-    "lastChecked": "2026-12-11T18:05:00Z"
+    "note": "12 Dec 06:31: Reed shows a new Sytner Select Northampton Sales Executive (£44,380 OTE, posted ~10 Dec, no car sales experience asked) with Apply button, but Sytner's own careers site won't load and Reed gives no closing date – not provable, not added.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
@@ -486,8 +486,8 @@
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "6 Dec 12:31: Sales Advisor – Northampton Omoda on Allen list but its page only came back as yesterday's stored copy – not re-proved.",
-    "lastChecked": "2026-12-06T12:45:17Z"
+    "note": "12 Dec 06:31: Allen list has no MK/Northampton roles.",
+    "lastChecked": "2026-12-12T06:55:00Z"
   },
   {
     "id": "glyn-hopkin-st-albans",
