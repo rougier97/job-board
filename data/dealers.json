@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 1,
-    "note": "12 Dec 17:31: Sales Executive (Bedford, ref 0002/02) live with form, closes 31/12/2026, and on Motorvogue careers list – back in PLAN.",
-    "lastChecked": "2026-12-12T17:55:00Z"
+    "openRoles": 0,
+    "note": "12 Dec 22:31: listing page could not be fetched this run, so it could not be re-proved open – removed from PLAN; re-check next FULL run. 12 Dec 17:31: Sales Executive (Bedford, ref 0002/02) live with form, closes 31/12/2026, and on Motorvogue careers list – back in PLAN.",
+    "lastChecked": "2026-12-12T22:45:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -475,9 +475,9 @@
     "group": "Gates Group",
     "area": "Stevenage",
     "careersUrl": "https://careers.gates.co.uk/jobs",
-    "openRoles": 1,
-    "note": "12 Dec 17:31: Trainee Sales Executive – BYD Stevenage live (posted 16 Nov) and on Gates careers list – back in PLAN.",
-    "lastChecked": "2026-12-12T17:55:00Z"
+    "openRoles": 0,
+    "note": "12 Dec 22:31: listing page could not be fetched this run, so it could not be re-proved open – removed from PLAN; re-check next FULL run. 12 Dec 17:31: Trainee Sales Executive – BYD Stevenage live (posted 16 Nov) and on Gates careers list – back in PLAN.",
+    "lastChecked": "2026-12-12T22:45:00Z"
   },
   {
     "id": "allen-omoda-northampton",
