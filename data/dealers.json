@@ -66,8 +66,8 @@
     "area": "Northampton",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "9 Dec 17:31: Indeed alert shows Bells Motor Group \"Sales Executive\" in Bedford (~2 Dec) and Northampton (~4 Dec), £20k basic – no listing page could be opened to prove it, not added.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "note": "12 Dec 17:31: Bells Volvo Sales Executive ads (Bedford & Northampton, £20k basic / £55k+ OTE) live on Indeed but list '2 years car sales required' – skipped; worth a direct call to ask if they'd train.",
+    "lastChecked": "2026-12-12T17:55:00Z"
   },
   {
     "id": "bells-volvo-bedford",
@@ -76,8 +76,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "12 Dec 06:31: no Bells careers page or live listing could be opened – not proved.",
-    "lastChecked": "2026-12-12T06:55:00Z"
+    "note": "12 Dec 17:31: Bells Volvo Sales Executive ads (Bedford & Northampton, £20k basic / £55k+ OTE) live on Indeed but list '2 years car sales required' – skipped; worth a direct call to ask if they'd train.",
+    "lastChecked": "2026-12-12T17:55:00Z"
   },
   {
     "id": "bells-volvo-northampton",
@@ -86,8 +86,8 @@
     "area": "Northampton",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "9 Dec 17:31: Indeed alert shows Bells Motor Group \"Sales Executive\" in Bedford (~2 Dec) and Northampton (~4 Dec), £20k basic – no listing page could be opened to prove it, not added.",
-    "lastChecked": "2026-12-09T17:44:40Z"
+    "note": "12 Dec 17:31: Bells Volvo Sales Executive ads (Bedford & Northampton, £20k basic / £55k+ OTE) live on Indeed but list '2 years car sales required' – skipped; worth a direct call to ask if they'd train.",
+    "lastChecked": "2026-12-12T17:55:00Z"
   },
   {
     "id": "bf-cars",
@@ -325,9 +325,9 @@
     "group": "Motorvogue",
     "area": "Bedford",
     "careersUrl": "",
-    "openRoles": 0,
-    "note": "12 Dec 12:31: Sales Executive (Bedford) still shown on Motorvogue's page (closes 31/12/2026, no experience needed) but again only yesterday's stored copy came back – not provable live this run, not re-added.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "openRoles": 1,
+    "note": "12 Dec 17:31: Sales Executive (Bedford, ref 0002/02) live with form, closes 31/12/2026, and on Motorvogue careers list – back in PLAN.",
+    "lastChecked": "2026-12-12T17:55:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -475,9 +475,9 @@
     "group": "Gates Group",
     "area": "Stevenage",
     "careersUrl": "https://careers.gates.co.uk/jobs",
-    "openRoles": 0,
-    "note": "4 Dec 06:31: no BYD Stevenage sales listing found.",
-    "lastChecked": "2026-12-04T06:39:57Z"
+    "openRoles": 1,
+    "note": "12 Dec 17:31: Trainee Sales Executive – BYD Stevenage live (posted 16 Nov) and on Gates careers list – back in PLAN.",
+    "lastChecked": "2026-12-12T17:55:00Z"
   },
   {
     "id": "allen-omoda-northampton",
