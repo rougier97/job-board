@@ -1,30 +1,44 @@
 [
-{
-"id": "green-light-bedford-sales-advisor-energy-1312",
-"category": "Sales trainee",
-"title": "Sales Advisor – Energy",
-"company": "Green Light Consultancy",
-"town": "Bedford",
-"driveMins": 15,
-"pay": "£23,750 basic (£25k after probation) + uncapped commission – £30–35k OTE year 1",
-"link": "https://www.reed.co.uk/jobs/sales-advisor/57646023",
-"closes": "",
-"why": "Outbound B2B phone sales building your own customer base – very close to what you did at Curve Media. Base rises to £25k after probation with £30–35k expected in year one.",
-"checked": "2026-12-13T13:05:00Z",
-"checkNote": "Reed page live with Apply now + listed on Reed Bedford sales search this run"
-},
-{
-"id": "ubt-bedford-telesales-executive-1312",
-"category": "Sales trainee",
-"title": "Telesales Executive",
-"company": "UBT (Universal Business Team)",
-"town": "Bedford",
-"driveMins": 10,
-"pay": "£30,000 basic + uncapped commission (£30–40k)",
-"link": "https://www.reed.co.uk/jobs/telesales-executive/56694318",
-"closes": "",
-"why": "Strong £30k basic in Bedford, booking and attending B2B sales appointments and working to a sales target – your Curve Media cold-calling record is your answer.",
-"checked": "2026-12-13T13:05:00Z",
-"checkNote": "Reed page live with Apply now + listed on Reed Bedford sales search this run"
-}
+ {
+  "id": "findcore-luton-sales-executive-events-1312",
+  "category": "Sales trainee",
+  "title": "Sales Executive (conference delegate sales)",
+  "company": "FindCore (for an events & media company)",
+  "town": "Luton",
+  "driveMins": 30,
+  "pay": "£27,000–£30,000 basic + commission (OTE ~£37–40k)",
+  "link": "https://www.reed.co.uk/jobs/sales-executive/57680160",
+  "closes": "",
+  "why": "Selling delegate places for international conferences by phone – almost exactly the events/media selling you did at Curve Media. B2B or telesales experience is a plus, not required.",
+  "checked": "2026-12-13T13:50:00Z",
+  "checkNote": "Reed page live with Apply now + listed on Reed Bedford telesales search this run"
+ },
+ {
+  "id": "green-light-bedford-sales-advisor-energy-1312",
+  "category": "Sales trainee",
+  "title": "Sales Advisor – Energy",
+  "company": "Green Light Consultancy",
+  "town": "Bedford",
+  "driveMins": 15,
+  "pay": "£23,750 basic (£25k after probation) + uncapped commission – £30–35k OTE year 1",
+  "link": "https://www.reed.co.uk/jobs/sales-advisor/57646023",
+  "closes": "",
+  "why": "Outbound B2B phone sales building your own customer base – very close to what you did at Curve Media. Base rises to £25k after probation with £30–35k expected in year one.",
+  "checked": "2026-12-13T13:50:00Z",
+  "checkNote": "Reed page live with Apply now + listed on Reed Bedford search this run"
+ },
+ {
+  "id": "ubt-bedford-telesales-executive-1312",
+  "category": "Sales trainee",
+  "title": "Telesales Executive",
+  "company": "UBT (Universal Business Team)",
+  "town": "Bedford",
+  "driveMins": 10,
+  "pay": "£30,000 basic + uncapped commission (£30–40k)",
+  "link": "https://www.reed.co.uk/jobs/telesales-executive/56694318",
+  "closes": "",
+  "why": "Strong £30k basic in Bedford, booking and attending B2B sales appointments and working to a sales target – your Curve Media cold-calling record is your answer.",
+  "checked": "2026-12-13T13:50:00Z",
+  "checkNote": "Reed page live with Apply now + listed on Reed Bedford search this run"
+ }
 ]

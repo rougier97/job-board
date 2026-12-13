@@ -316,8 +316,8 @@
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 1,
-    "note": "13 Dec 12:31: MINI Sales Executive (£20k/£45k OTE, no car sales experience needed) live on Reed – added to PLAN.",
-    "lastChecked": "2026-12-13T13:05:00Z"
+    "note": "13 Dec 13:31: MINI Sales Executive still live on Reed (re-checked).",
+    "lastChecked": "2026-12-13T13:50:00Z"
   },
   {
     "id": "motorvogue-bedford",
@@ -518,5 +518,15 @@
     "openRoles": 0,
     "note": "found in nearby sweep · 12 Dec 12:31: Sales Executive/Representative advertised (Indeed alert 11 Dec) but asks for proven motor-trade sales experience – not added.",
     "lastChecked": "2026-12-12T13:05:00Z"
+  },
+  {
+    "id": "sytner-mini-stevenage",
+    "name": "Sytner MINI Stevenage",
+    "group": "Sytner",
+    "area": "Stevenage",
+    "careersUrl": "https://jobs.sytner.co.uk",
+    "openRoles": 1,
+    "note": "13 Dec 13:31: found in nearby sweep – MINI Sales Executive (£20k/£45k OTE, customer service or sales background) live on Reed, added to PLAN.",
+    "lastChecked": "2026-12-13T13:50:00Z"
   }
 ]
