@@ -6,8 +6,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "12 Dec 12:31: Allen live list (5 roles) has none in MK/Northampton.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "allen-ford-northampton",
@@ -16,8 +16,8 @@
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "12 Dec 12:31: Allen live list (5 roles) has none in MK/Northampton.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "allen-kia-mk",
@@ -26,8 +26,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "12 Dec 12:31: Allen live list (5 roles) has none in MK/Northampton.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "allen-maxus-northampton",
@@ -36,8 +36,8 @@
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "2 Dec 06:31: Commercial Sales Advisor MAXUS Northampton still on Allen list but posted 15 Sep – over 30 days old, not added.",
-    "lastChecked": "2026-12-04T21:40:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "allen-omoda-mk",
@@ -46,8 +46,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "12 Dec 12:31: Allen live list (5 roles) has none in MK/Northampton.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "auto-globe",
@@ -146,8 +146,8 @@
     "area": "Bedford",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": 0,
-    "note": "12 Dec 06:31: careers page lists no vacancies; Workday site linked. Speculative approach still valid.",
-    "lastChecked": "2026-12-12T06:55:00Z"
+    "note": "13 Dec 06:31: careers vacancies table empty; Workday site linked. Speculative kept.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "eagell-toyota-mk",
@@ -326,8 +326,8 @@
     "area": "Bedford",
     "careersUrl": "",
     "openRoles": 0,
-    "note": "12 Dec 22:31: listing page could not be fetched this run, so it could not be re-proved open – removed from PLAN; re-check next FULL run. 12 Dec 17:31: Sales Executive (Bedford, ref 0002/02) live with form, closes 31/12/2026, and on Motorvogue careers list – back in PLAN.",
-    "lastChecked": "2026-12-12T22:45:00Z"
+    "note": "13 Dec 06:31: Bedford Sales Executive page couldn't be fetched live (only aggregator copies) – still not provable, not re-added.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "motorvogue-northampton",
@@ -476,8 +476,8 @@
     "area": "Stevenage",
     "careersUrl": "https://careers.gates.co.uk/jobs",
     "openRoles": 0,
-    "note": "12 Dec 22:31: listing page could not be fetched this run, so it could not be re-proved open – removed from PLAN; re-check next FULL run. 12 Dec 17:31: Trainee Sales Executive – BYD Stevenage live (posted 16 Nov) and on Gates careers list – back in PLAN.",
-    "lastChecked": "2026-12-12T22:45:00Z"
+    "note": "13 Dec 06:31: BYD Trainee Sales Executive page couldn't be fetched live – still not provable, not re-added.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "allen-omoda-northampton",
@@ -486,8 +486,8 @@
     "area": "Northampton",
     "careersUrl": "https://allenmotorgroup.teamtailor.com/",
     "openRoles": 0,
-    "note": "12 Dec 12:31: Allen live list (5 roles) has none in MK/Northampton.",
-    "lastChecked": "2026-12-12T13:05:00Z"
+    "note": "13 Dec 06:31: Allen list (5 roles: Brentwood, Rayleigh, Warwick) has none in MK/Northampton; MK Kia Sales Controller ad is an old copy needing transaction-manager experience.",
+    "lastChecked": "2026-12-13T06:55:00Z"
   },
   {
     "id": "glyn-hopkin-st-albans",
