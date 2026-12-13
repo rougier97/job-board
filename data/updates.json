@@ -1,5 +1,9 @@
 [
  {
+  "time": "2026-12-13T19:58:00Z",
+  "text": "4 removed (couldn't be proved open this run – Reed pages unreachable): Sales Executive at Sytner Select Northampton, MINI Sales Executive at Sytner Stevenage, and Explore picks FindCore Luton and UBT Bedford. They'll come back if a later check proves them live."
+ },
+ {
   "time": "2026-12-13T18:43:00Z",
   "text": "1 removed: MINI Sales Executive at Sytner Luton – it couldn't be proven still open this check (the listing wouldn't load). Will re-add if it turns up again. Other jobs re-checked and still open; nothing new."
  },
@@ -234,9 +238,5 @@
  {
   "time": "2026-11-26T13:40:00Z",
   "text": "Sales Advisor at Allen OMODA Northampton taken off the list for now – its page couldn't be re-checked this run. It'll return if a later run proves it's still open."
- },
- {
-  "time": "2026-11-26T12:50:00Z",
-  "text": "Back in your list: Sales Advisor at Allen OMODA Northampton (£23,453 basic + uncapped commission + company car, no experience needed) – re-checked and still open."
  }
 ]
