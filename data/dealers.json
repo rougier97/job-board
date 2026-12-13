@@ -315,9 +315,9 @@
   "group": "Sytner",
   "area": "Luton",
   "careersUrl": "https://jobs.sytner.co.uk",
-  "openRoles": 1,
-  "note": "13 Dec 17:31: still listed on Reed's live Sytner list (re-checked).",
-  "lastChecked": "2026-12-13T18:05:00Z"
+  "openRoles": 0,
+  "note": "13 Dec 18:31: MINI Sales Executive couldn't be proven open this run (Reed blocked the listing and it wasn't on the pages that loaded) – removed; will re-add if it shows up again.",
+  "lastChecked": "2026-12-13T18:43:00Z"
  },
  {
   "id": "motorvogue-bedford",
@@ -416,8 +416,8 @@
   "area": "Northampton",
   "careersUrl": "https://jobs.sytner.co.uk",
   "openRoles": 1,
-  "note": "13 Dec 17:31: still listed on Reed's live Sytner list (re-checked).",
-  "lastChecked": "2026-12-13T18:05:00Z"
+  "note": "13 Dec 18:31: still listed on Reed's live searches (re-checked).",
+  "lastChecked": "2026-12-13T18:43:00Z"
  },
  {
   "id": "thurlow-nunn-vauxhall-luton",
@@ -526,7 +526,7 @@
   "area": "Stevenage",
   "careersUrl": "https://jobs.sytner.co.uk",
   "openRoles": 1,
-  "note": "13 Dec 17:31: still listed on Reed's live Sytner list (re-checked).",
-  "lastChecked": "2026-12-13T18:05:00Z"
+  "note": "13 Dec 18:31: still listed on Reed's live searches (re-checked).",
+  "lastChecked": "2026-12-13T18:43:00Z"
  }
 ]
