@@ -327,7 +327,7 @@
   "careersUrl": "",
   "openRoles": "1",
   "note": "15 Dec 12:31: Sales Executive (Bedford) still on Motorvogue careers page, form live, closes 31 Dec 2026. Dunstable sales roles gone.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "lastChecked": "2026-12-15T14:55:00Z"
  },
  {
   "id": "motorvogue-northampton",
@@ -525,9 +525,9 @@
   "group": "Sytner",
   "area": "Stevenage",
   "careersUrl": "https://jobs.sytner.co.uk",
-  "openRoles": "1",
-  "note": "15 Dec 12:31: MINI Sales Executive re-advertised on CV-Library (posted ~10 Dec) – proved live and back in PLAN.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "openRoles": "0",
+  "note": "MINI Sales Executive (CV-Library 225922965) couldn't be re-proved open at 14:31 (CV-Library/Sytner pages unreachable) – removed; recheck next run",
+  "lastChecked": "2026-12-15T14:55:00Z"
  },
  {
   "name": "Vindis Volkswagen Bedford",
