@@ -246,8 +246,8 @@
   "area": "Northampton",
   "careersUrl": "https://careers.listers.co.uk",
   "openRoles": "0",
-  "note": "10 Dec 12:31: Honda Northampton Car Sales Exec (33236) says \"vacancy now closed\"; other Listers ads expired.",
-  "lastChecked": "2026-12-10T12:49:22Z"
+  "note": "16 Dec 12:31: Trainee Car Sales Executive (ref 30602) page says 'This vacancy is now closed'.",
+  "lastChecked": "2026-12-16T12:43:23Z"
  },
  {
   "id": "lr-northampton",
@@ -326,8 +326,8 @@
   "area": "Bedford",
   "careersUrl": "",
   "openRoles": "1",
-  "note": "16 Dec 06:31: Sales Executive (Bedford, ref 0002/02) still live, closes 31 Dec – in PLAN. Careers list also shows Kings Lynn, Bury St Edmunds, Norwich (too far); Dunstable page now redirects to careers index.",
-  "lastChecked": "2026-12-16T06:54:49Z"
+  "note": "16 Dec 12:31: Sales Executive (Bedford) re-proved – page + form live, closes 31 Dec, still on Motorvogue careers list. Dunstable Sales Executive ad now closed (redirects to careers index).",
+  "lastChecked": "2026-12-16T12:43:23Z"
  },
  {
   "id": "motorvogue-northampton",
@@ -416,8 +416,8 @@
   "area": "Northampton",
   "careersUrl": "https://jobs.sytner.co.uk",
   "openRoles": "0",
-  "note": "15 Dec 06:31: Sales Executive (OTE £44,380) seen on CV-Library (posted ~9 Dec) but Sytner's own page wouldn't load, so not proved – not added.",
-  "lastChecked": "2026-12-15T07:20:00Z"
+  "note": "16 Dec 12:31: Sytner pages only gave old/undated copies (Mercedes-Benz Bedford Sales Consultant closed Sept 2025, needs automotive experience) – nothing provable.",
+  "lastChecked": "2026-12-16T12:43:23Z"
  },
  {
   "id": "thurlow-nunn-vauxhall-luton",
@@ -456,8 +456,8 @@
   "area": "Letchworth",
   "careersUrl": "https://www.graingermotorgroup.com/careers",
   "openRoles": "0",
-  "note": "10 Dec 13:31: Huntingdon Sales Executive removed – page only gave a cached copy with no apply button and it was missing from the live BYD/Omoda/Jaecoo careers lists, so it couldn't be proved open.",
-  "lastChecked": "2026-12-10T13:50:00Z"
+  "note": "16 Dec 12:31: Letchworth Mazda Sales Executive page asks for 2 years' motor sales experience, no apply button or date – not added.",
+  "lastChecked": "2026-12-16T12:43:23Z"
  },
  {
   "id": "webuyanycar-biggleswade",
@@ -531,9 +531,9 @@
  },
  {
   "name": "Vindis Volkswagen Bedford",
-  "lastChecked": "2026-12-15T12:44:00Z",
+  "lastChecked": "2026-12-16T12:43:23Z",
   "openRoles": "0",
-  "note": "found in nearby sweep · 15 Dec 12:31: 'Sales Executive - Bedford Volkswagen' seen on Indeed's Luton car-sales list but the ad itself couldn't be opened (fetch limit) – not proved, not added yet.",
+  "note": "16 Dec 12:31: no Bedford sales ad found that could be opened (only a Vindis Stapleford/Cambridge listing) – nothing added.",
   "group": "Vindis Group",
   "area": "Bedford",
   "careersUrl": ""
@@ -545,7 +545,7 @@
   "area": "Letchworth",
   "careersUrl": "https://www.rrg-group.com/vacancies/",
   "openRoles": "0",
-  "note": "found in nearby sweep · 16 Dec 06:31: 'Car Sales Executive Chery' (£20k–£55k, motor trade experience not essential) posted 15 Dec on Indeed and on RRG's vacancy list, but the ad itself couldn't be opened to prove it – will retry.",
-  "lastChecked": "2026-12-16T06:54:49Z"
+  "note": "16 Dec 12:31: 'Car Sales Executive Chery' still only seen in an Indeed alert; no fetchable RRG ad found – not proved, not added.",
+  "lastChecked": "2026-12-16T12:43:23Z"
  }
 ]
