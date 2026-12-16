@@ -6,8 +6,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "allen-ford-northampton",
@@ -16,8 +16,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "allen-kia-mk",
@@ -26,8 +26,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "allen-maxus-northampton",
@@ -36,8 +36,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "allen-omoda-mk",
@@ -46,8 +46,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "auto-globe",
@@ -206,8 +206,8 @@
   "area": "Luton",
   "careersUrl": "https://careers.lithia.co.uk",
   "openRoles": "0",
-  "note": "15 Dec 06:31: only manager roles (MK Hyundai, MK BMW/MINI) on Lithia; no nearby sales exec.",
-  "lastChecked": "2026-12-15T07:20:00Z"
+  "note": "16 Dec 06:31: only old/undated Lithia pages (MK Sales Administrator 21329 has no apply button or date, Hitchin Audi Sales Exec old); nothing provable.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "fs-performance",
@@ -326,8 +326,8 @@
   "area": "Bedford",
   "careersUrl": "",
   "openRoles": "1",
-  "note": "Sales Executive (Bedford) live, closes 31 Dec – in PLAN. Dunstable Sales Exec page now redirects to careers index (closed).",
-  "lastChecked": "2026-12-15T17:58:00Z"
+  "note": "16 Dec 06:31: Sales Executive (Bedford, ref 0002/02) still live, closes 31 Dec – in PLAN. Careers list also shows Kings Lynn, Bury St Edmunds, Norwich (too far); Dunstable page now redirects to careers index.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "motorvogue-northampton",
@@ -486,8 +486,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "15 Dec 12:31: Allen list (5 roles) – only a Master Technician in MK; no sales roles nearby.",
-  "lastChecked": "2026-12-15T12:44:00Z"
+  "note": "16 Dec 06:31: Allen list (5 roles) – only a Master Technician at MK OMODA nearby; no sales roles near Bedford.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  },
  {
   "id": "glyn-hopkin-st-albans",
@@ -537,5 +537,15 @@
   "group": "Vindis Group",
   "area": "Bedford",
   "careersUrl": ""
+ },
+ {
+  "id": "rrg-chery-letchworth",
+  "name": "RRG Chery Letchworth",
+  "group": "RRG Group",
+  "area": "Letchworth",
+  "careersUrl": "https://www.rrg-group.com/vacancies/",
+  "openRoles": "0",
+  "note": "found in nearby sweep · 16 Dec 06:31: 'Car Sales Executive Chery' (£20k–£55k, motor trade experience not essential) posted 15 Dec on Indeed and on RRG's vacancy list, but the ad itself couldn't be opened to prove it – will retry.",
+  "lastChecked": "2026-12-16T06:54:49Z"
  }
 ]
