@@ -155,9 +155,9 @@
   "group": "Steven Eagell",
   "area": "Milton Keynes",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-  "openRoles": "0",
-  "note": "9 Dec 17:31: Eagell vacancies table empty.",
-  "lastChecked": "2026-12-09T17:44:40Z"
+  "openRoles": 0,
+  "note": "17 Dec 17:31: Eagell vacancies table empty (live page); Workday board linked.",
+  "lastChecked": "2026-12-17T17:55:00Z"
  },
  {
   "id": "eagell-toyota-northampton",
@@ -205,9 +205,9 @@
   "group": "Evans Halshaw",
   "area": "Luton",
   "careersUrl": "https://careers.lithia.co.uk",
-  "openRoles": "0",
-  "note": "17 Dec 06:31: only old/undated Lithia pages near Bedford (MK Sales Administrator 21329, Bedford Ford Service Advisor 23455) – nothing provable.",
-  "lastChecked": "2026-12-17T07:05:00Z"
+  "openRoles": 0,
+  "note": "17 Dec 17:31: Copart Bedford Automotive Retail Sales Exec on Find a Job closed Feb 2026; nothing current provable nearby.",
+  "lastChecked": "2026-12-17T17:55:00Z"
  },
  {
   "id": "fs-performance",
@@ -455,9 +455,9 @@
   "group": "Grainger Motor Group",
   "area": "Letchworth",
   "careersUrl": "https://www.graingermotorgroup.com/careers",
-  "openRoles": "0",
-  "note": "16 Dec 12:31: Letchworth Mazda Sales Executive page asks for 2 years' motor sales experience, no apply button or date – not added.",
-  "lastChecked": "2026-12-16T12:43:23Z"
+  "openRoles": 0,
+  "note": "17 Dec 17:31: Indeed Letchworth Honda Car Sales Executive (£30–55k) shows 'expired' and asks 2 yrs motor sales – not added.",
+  "lastChecked": "2026-12-17T17:55:00Z"
  },
  {
   "id": "webuyanycar-biggleswade",
@@ -544,9 +544,9 @@
   "group": "RRG Group",
   "area": "Letchworth",
   "careersUrl": "https://www.rrg-group.com/vacancies/",
-  "openRoles": "0",
-  "note": "17 Dec 06:31: 'Car Sales Executive Chery' (£20k basic / up to £55k OTE, motor trade experience not essential) in Indeed alerts 15 & 16 Dec; Indeed ad and RRG list only came back as stored copies – not proved, not added.",
-  "lastChecked": "2026-12-17T07:05:00Z"
+  "openRoles": 0,
+  "note": "17 Dec 17:31: Chery Car Sales Executive still in Indeed alerts (16 Dec) but no live listing page or RRG list could be opened – not proved.",
+  "lastChecked": "2026-12-17T17:55:00Z"
  },
  {
   "id": "brayley-mk",
@@ -554,8 +554,8 @@
   "group": "Brayley",
   "area": "Milton Keynes",
   "careersUrl": "",
-  "openRoles": "0",
-  "note": "found in nearby sweep · 17 Dec 12:31: Indeed lists a Sales Executive (£27.5k basic / £50k OTE) in MK, but the ad page couldn't be opened (fetch limit) – not proved.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "openRoles": 0,
+  "note": "found in nearby sweep · 17 Dec 17:31: no Brayley listing page could be opened (Reed/Indeed blocked) – not proved.",
+  "lastChecked": "2026-12-17T17:55:00Z"
  }
 ]
