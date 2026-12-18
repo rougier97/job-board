@@ -6,8 +6,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "allen-ford-northampton",
@@ -16,8 +16,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "allen-kia-mk",
@@ -26,8 +26,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "allen-maxus-northampton",
@@ -36,8 +36,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "allen-omoda-mk",
@@ -46,8 +46,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "auto-globe",
@@ -156,8 +156,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
   "openRoles": 0,
-  "note": "17 Dec 17:31: Eagell vacancies table empty (live page); Workday board linked.",
-  "lastChecked": "2026-12-17T17:55:00Z"
+  "note": "18 Dec 06:31: Eagell vacancies table empty.",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "eagell-toyota-northampton",
@@ -486,8 +486,8 @@
   "area": "Northampton",
   "careersUrl": "https://allenmotorgroup.teamtailor.com/",
   "openRoles": "0",
-  "note": "17 Dec 12:31: Allen Teamtailor list (stored copy 14 Dec) – only Master Technician at MK OMODA nearby; no sales roles near.",
-  "lastChecked": "2026-12-17T12:55:00Z"
+  "note": "18 Dec 06:31: Allen Teamtailor list (stored copy 14 Dec) – no sales roles near you (only Master Technician MK OMODA).",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "glyn-hopkin-st-albans",
@@ -545,17 +545,27 @@
   "area": "Letchworth",
   "careersUrl": "https://www.rrg-group.com/vacancies/",
   "openRoles": 0,
-  "note": "17 Dec 17:31: Chery Car Sales Executive still in Indeed alerts (16 Dec) but no live listing page or RRG list could be opened – not proved.",
-  "lastChecked": "2026-12-17T17:55:00Z"
+  "note": "18 Dec 06:31: Car Sales Executive Chery (£20–55k, motor trade experience not essential) still in Indeed alert of 17 Dec, but no listing page could be opened – not proved.",
+  "lastChecked": "2026-12-18T06:45:00Z"
  },
  {
   "id": "brayley-mk",
   "name": "Brayley Milton Keynes",
   "group": "Brayley",
   "area": "Milton Keynes",
-  "careersUrl": "",
+  "careersUrl": "https://brayleys-careers.wearelanded.com/",
   "openRoles": 0,
-  "note": "found in nearby sweep · 17 Dec 17:31: no Brayley listing page could be opened (Reed/Indeed blocked) – not proved.",
-  "lastChecked": "2026-12-17T17:55:00Z"
+  "note": "found in nearby sweep · 18 Dec 06:31: Brayleys careers list shows Sales Executive MK (SESMK1226-671, £27.5k–£50k, closes 21 Dec) but the job page itself (short link) couldn't be opened – not proved.",
+  "lastChecked": "2026-12-18T06:45:00Z"
+ },
+ {
+  "id": "roi-automotive-mk",
+  "name": "ROI Automotive Milton Keynes",
+  "group": "ROI Automotive",
+  "area": "Milton Keynes",
+  "careersUrl": "https://returnoninvestment.teamtailor.com/",
+  "openRoles": 1,
+  "note": "found in nearby sweep · 18 Dec 06:31: Sales Support Executive (ŠKODA, £24k, hybrid) proved open – added.",
+  "lastChecked": "2026-12-18T06:45:00Z"
  }
 ]
