@@ -115,9 +115,9 @@
     "group": "Sytner",
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "20 Dec 12:31: Sytner list shows 2 openings at Sytner Luton (titles not loadable); MINI Sales Executive seen on CV-Library – not proved.",
-    "lastChecked": "2026-12-20T12:55:00Z"
+    "openRoles": 0,
+    "note": "20 Dec 17:31: Sytner Luton Sales Executive pages are stored copies (closed 2025, need automotive sales experience); nothing new provable.",
+    "lastChecked": "2026-12-20T17:43:00Z"
   },
   {
     "id": "carnet-bedford",
@@ -145,9 +145,9 @@
     "group": "Steven Eagell",
     "area": "Bedford",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-    "openRoles": "0",
-    "note": "20 Dec 12:31: Steven Eagell vacancies table still empty. Speculative entry kept.",
-    "lastChecked": "2026-12-20T12:55:00Z"
+    "openRoles": 0,
+    "note": "20 Dec 17:31: recruitment page couldn't be loaded this run (it was fine at 12:31). Speculative entry kept.",
+    "lastChecked": "2026-12-20T17:43:00Z"
   },
   {
     "id": "eagell-toyota-mk",
@@ -315,9 +315,9 @@
     "group": "Sytner",
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "20 Dec 12:31: CV-Library shows Sytner MINI Sales Executive Luton (posted 8 Dec, £20k basic / £45k OTE, customer service or sales background asked) with Apply – but no closing date and Sytner's own list wouldn't load job titles, so not proved yet.",
-    "lastChecked": "2026-12-20T12:55:00Z"
+    "openRoles": 0,
+    "note": "20 Dec 17:31: CV-Library MINI Sales Executive Luton (225916996, posted 8 Dec, £20k / £45k OTE, customer service or sales background) page live, but not on Sytner's own list or CV-Library's Sytner list, no closing date – still not proved.",
+    "lastChecked": "2026-12-20T17:43:00Z"
   },
   {
     "id": "motorvogue-bedford",
@@ -415,9 +415,9 @@
     "group": "Sytner",
     "area": "Northampton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "17 Dec 12:31: Sytner jobs site only returned generic stored campaign pages – nothing provable.",
-    "lastChecked": "2026-12-17T12:55:00Z"
+    "openRoles": 0,
+    "note": "20 Dec 17:31: Sales Executive 8651 page wouldn't load – not proved.",
+    "lastChecked": "2026-12-20T17:43:00Z"
   },
   {
     "id": "thurlow-nunn-vauxhall-luton",
@@ -554,9 +554,9 @@
     "group": "Brayley",
     "area": "Milton Keynes",
     "careersUrl": "https://brayleys-careers.wearelanded.com/",
-    "openRoles": "0",
-    "note": "found in nearby sweep · 20 Dec 12:31: Sales Executive MK SESMK1226-671 (£27.5k–£50k OTE, closes 21 Dec) still only seen in an Indeed alert; Brayleys listing page couldn't be opened – not proved.",
-    "lastChecked": "2026-12-20T12:55:00Z"
+    "openRoles": 0,
+    "note": "found in nearby sweep · 20 Dec 17:31: Sales Executive MK SESMK1226-671 (closes 21 Dec) still only seen in an Indeed alert; no listing page found – not proved.",
+    "lastChecked": "2026-12-20T17:43:00Z"
   },
   {
     "id": "roi-automotive-mk",
