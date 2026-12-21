@@ -116,8 +116,8 @@
   "area": "Luton",
   "careersUrl": "https://jobs.sytner.co.uk",
   "openRoles": 0,
-  "note": "21 Dec 06:31: Sytner Sales Executives campaign page lists no specific nearby vacancies; nothing new provable.",
-  "lastChecked": "2026-12-21T06:55:00Z"
+  "note": "21 Dec 12:31: Sytner Luton Sales Executive page is an old stored copy (closed Sept 2025); nothing new provable.",
+  "lastChecked": "2026-12-21T12:55:00Z"
  },
  {
   "id": "carnet-bedford",
@@ -146,8 +146,8 @@
   "area": "Bedford",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
   "openRoles": 0,
-  "note": "21 Dec 06:31: Eagell recruitment site loads but vacancies table empty; no Bedford sales role. Speculative entry kept.",
-  "lastChecked": "2026-12-21T06:55:00Z"
+  "note": "21 Dec 12:31: Eagell recruitment pages load but vacancies table empty; Bedford location page still valid. Speculative entry kept.",
+  "lastChecked": "2026-12-21T12:55:00Z"
  },
  {
   "id": "eagell-toyota-mk",
@@ -285,9 +285,9 @@
   "group": "Marshall Motor Group",
   "area": "Milton Keynes",
   "careersUrl": "https://careers.marshall.co.uk",
-  "openRoles": "0",
-  "note": "21 Dec 06:31: Marshall careers search results only old vacancy pages; no Car Sales Exec MK provable.",
-  "lastChecked": "2026-12-21T06:55:00Z"
+  "openRoles": 0,
+  "note": "21 Dec 12:31: only stored copies of Marshall Sales Executive pages (Loughton, Harlow, Ashford – too far); nothing near you provable.",
+  "lastChecked": "2026-12-21T12:55:00Z"
  },
  {
   "id": "mb-milton-keynes",
@@ -475,9 +475,9 @@
   "group": "Gates Group",
   "area": "Stevenage",
   "careersUrl": "https://careers.gates.co.uk/jobs",
-  "openRoles": "0",
-  "note": "21 Dec 06:31: Gates BYD Trainee Sales Executive still pushed by Indeed match email, but no Gates listing page found or loadable – not provable.",
-  "lastChecked": "2026-12-21T06:55:00Z"
+  "openRoles": 0,
+  "note": "21 Dec 12:31: Gates Trainee Sales Executive – BYD Stevenage is live on careers.gates.co.uk (application form loads, on the live jobs list) but it was first posted 16 Nov (over 30 days), so not re-added. Also Trainee Transit Centre Sales Specialist Stevenage live but posted July. Pay 'negotiable'.",
+  "lastChecked": "2026-12-21T12:55:00Z"
  },
  {
   "id": "allen-omoda-northampton",
@@ -495,9 +495,9 @@
   "group": "Glyn Hopkin",
   "area": "St Albans",
   "careersUrl": "https://www.glynhopkin.com/careers/",
-  "openRoles": "0",
-  "note": "21 Dec 06:31: Glyn Hopkin Sales Advisors page still invites CVs to the careers email (MK listed) – speculative MK entry kept; no new nearby vacancy.",
-  "lastChecked": "2026-12-21T06:55:00Z"
+  "openRoles": 0,
+  "note": "21 Dec 12:31: Glyn Hopkin Sales Advisors page still lists Milton Keynes and invites CVs – speculative MK entry kept; no new nearby vacancy.",
+  "lastChecked": "2026-12-21T12:55:00Z"
  },
  {
   "id": "marshall-vw-letchworth",
