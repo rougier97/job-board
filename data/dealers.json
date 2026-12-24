@@ -146,8 +146,8 @@
   "area": "Bedford",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
   "openRoles": 0,
-  "note": "24 Dec 12:31: Recruitment pages live (Workday link + 01908 248910); no sales vacancy near you found.",
-  "lastChecked": "2026-12-24T12:55:00Z"
+  "note": "24 Dec 17:31: Eagell vacancies page empty; Lexus MK Sales Executive on Totaljobs is 4 weeks old and the listing wouldn't load – not provable.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "eagell-toyota-mk",
@@ -156,8 +156,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
   "openRoles": 0,
-  "note": "24 Dec 12:31: Recruitment pages live (Workday link + 01908 248910); no sales vacancy near you found.",
-  "lastChecked": "2026-12-24T12:55:00Z"
+  "note": "24 Dec 17:31: Eagell vacancies page empty; Lexus MK Sales Executive on Totaljobs is 4 weeks old and the listing wouldn't load – not provable.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "eagell-toyota-northampton",
@@ -165,9 +165,9 @@
   "group": "Steven Eagell",
   "area": "Northampton",
   "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
-  "openRoles": "0",
-  "note": "24 Dec 12:31: Recruitment pages live (Workday link + 01908 248910); no sales vacancy near you found.",
-  "lastChecked": "2026-12-24T12:55:00Z"
+  "openRoles": 0,
+  "note": "24 Dec 17:31: Eagell vacancies page empty; Lexus MK Sales Executive on Totaljobs is 4 weeks old and the listing wouldn't load – not provable.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "eh-ford-bedford",
@@ -265,9 +265,9 @@
   "group": "Marshall Motor Group",
   "area": "Bedford",
   "careersUrl": "https://careers.marshall.co.uk",
-  "openRoles": "0",
-  "note": "24 Dec 06:31: no live Marshall sales exec listing near you found (Totaljobs shows only a month-old Sales Executive with no location and a manager role).",
-  "lastChecked": "2026-12-24T07:05:00Z"
+  "openRoles": 0,
+  "note": "24 Dec 17:31: Marshall careers pages found (e.g. VW Milton Keynes Car Sales Executive £27k / £50k+ OTE) were old stored copies with no apply button – not provable as open.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "marshall-volvo-mk",
@@ -275,9 +275,9 @@
   "group": "Marshall Motor Group",
   "area": "Milton Keynes",
   "careersUrl": "https://careers.marshall.co.uk",
-  "openRoles": "0",
-  "note": "24 Dec 06:31: no live Marshall sales exec listing near you found (Totaljobs shows only a month-old Sales Executive with no location and a manager role).",
-  "lastChecked": "2026-12-24T07:05:00Z"
+  "openRoles": 0,
+  "note": "24 Dec 17:31: Marshall careers pages found (e.g. VW Milton Keynes Car Sales Executive £27k / £50k+ OTE) were old stored copies with no apply button – not provable as open.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "marshall-vw-mk",
@@ -286,8 +286,8 @@
   "area": "Milton Keynes",
   "careersUrl": "https://careers.marshall.co.uk",
   "openRoles": 0,
-  "note": "24 Dec 06:31: no live Marshall sales exec listing near you found (Totaljobs shows only a month-old Sales Executive with no location and a manager role).",
-  "lastChecked": "2026-12-24T07:05:00Z"
+  "note": "24 Dec 17:31: Marshall careers pages found (e.g. VW Milton Keynes Car Sales Executive £27k / £50k+ OTE) were old stored copies with no apply button – not provable as open.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "mb-milton-keynes",
@@ -505,9 +505,9 @@
   "group": "Marshall Motor Group",
   "area": "Letchworth",
   "careersUrl": "https://careers.marshall.co.uk",
-  "openRoles": "0",
-  "note": "24 Dec 06:31: no live Marshall sales exec listing near you found (Totaljobs shows only a month-old Sales Executive with no location and a manager role).",
-  "lastChecked": "2026-12-24T07:05:00Z"
+  "openRoles": 0,
+  "note": "24 Dec 17:31: Marshall careers pages found (e.g. VW Milton Keynes Car Sales Executive £27k / £50k+ OTE) were old stored copies with no apply button – not provable as open.",
+  "lastChecked": "2026-12-24T17:55:00Z"
  },
  {
   "id": "nsa-motor-group-mk",
