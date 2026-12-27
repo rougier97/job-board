@@ -115,9 +115,9 @@
     "group": "Sytner",
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
-    "openRoles": "0",
-    "note": "27 Dec 06:31: BMW Brand Expert (Reed) removed – its listing page couldn't be loaded this run to prove it's still open. Will re-add if it can be re-proved.",
-    "lastChecked": "2026-12-27T07:20:00Z"
+    "openRoles": 0,
+    "note": "27 Dec 12:31: Sytner Luton Sales Executive page on jobs.sytner is an old stored copy (closed Sept 2025, experience required); nothing current.",
+    "lastChecked": "2026-12-27T13:10:00Z"
   },
   {
     "id": "carnet-bedford",
@@ -156,8 +156,8 @@
     "area": "Milton Keynes",
     "careersUrl": "https://steveneagell.wd3.myworkdayjobs.com/ExternalCareerSite",
     "openRoles": 0,
-    "note": "26 Dec 06:31: Lexus MK Sales Executive (£25k–£55k) still on Totaljobs but over a month old – not re-added; no Bedford/MK sales trainee vacancy found.",
-    "lastChecked": "2026-12-26T06:55:00Z"
+    "note": "27 Dec 12:31: Steven Eagell vacancies page has no roles listed; Totaljobs Lexus Sales Exec MK (1 month old) couldn't be opened – not added.",
+    "lastChecked": "2026-12-27T13:10:00Z"
   },
   {
     "id": "eagell-toyota-northampton",
@@ -316,8 +316,8 @@
     "area": "Luton",
     "careersUrl": "https://jobs.sytner.co.uk",
     "openRoles": 0,
-    "note": "26 Dec 17:31: MINI Sales Executive no longer shows on Reed Bedfordshire BMW search – not re-added.",
-    "lastChecked": "2026-12-26T17:50:33Z"
+    "note": "27 Dec 12:31: MINI Sales Executive still shows on Reed search but its listing page fails to load – not added.",
+    "lastChecked": "2026-12-27T13:10:00Z"
   },
   {
     "id": "motorvogue-bedford",
