@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "green-light-bedford-sales-advisor-energy-1231",
+    "category": "Sales trainee",
+    "title": "Sales Advisor – Energy",
+    "company": "Green Light Consultancy",
+    "town": "Bedford",
+    "driveMins": 10,
+    "pay": "£23,750 basic (£25k after probation), £30–35k OTE year 1",
+    "link": "https://www.reed.co.uk/jobs/sales-advisor/57646023",
+    "closes": "",
+    "why": "Office-based B2B energy sales in Bedford with full training — no previous sales experience needed, and the OTE clears £30k. Posted 3 Dec.",
+    "checked": "2026-12-31T13:05:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed trainee-sales search"
+  },
+  {
+    "id": "taylors-northampton-trainee-lettings-negotiator-1231",
+    "category": "Sales trainee",
+    "title": "Trainee Lettings Negotiator",
+    "company": "Taylors (Connells Group)",
+    "town": "Northampton",
+    "driveMins": 40,
+    "pay": "£25,000–£26,000 + uncapped commission",
+    "link": "https://www.reed.co.uk/jobs/trainee-lettings-negotiator/57665406",
+    "closes": "",
+    "why": "Estate-agency trainee sales role (valuations, viewings, negotiating lets); sales background preferred but not required. Needs a full licence and your own car.",
+    "checked": "2026-12-31T13:05:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed trainee-sales search"
+  }
+]
