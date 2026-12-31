@@ -1,5 +1,33 @@
 [
   {
+    "id": "connells-rushden-estate-agent-1231",
+    "category": "Sales trainee",
+    "title": "Estate Agent / Sales Negotiator",
+    "company": "Connells",
+    "town": "Rushden",
+    "driveMins": 25,
+    "pay": "£25k basic + uncapped commission",
+    "link": "https://www.reed.co.uk/jobs/estate-agent/57709237",
+    "closes": "",
+    "why": "Valuations, viewings and negotiating offers with full training — previous sales experience is 'ideal' but not essential, and Connells encourage people who don't tick every box to apply. Posted 23 Dec.",
+    "checked": "2026-12-31T17:55:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed negotiator search"
+  },
+  {
+    "id": "wallace-hind-wellingborough-sales-executive-1231",
+    "category": "Sales trainee",
+    "title": "Sales Executive (B2B training & compliance)",
+    "company": "Wallace Hind Selection (for a training & compliance firm)",
+    "town": "Wellingborough / Irthlingborough",
+    "driveMins": 30,
+    "pay": "£27,580 basic + uncapped commission (£300–£1,000+/month)",
+    "link": "https://www.reed.co.uk/jobs/sales-executive/57689704",
+    "closes": "",
+    "why": "Office-based inbound B2B sales: handling enquiries and turning quotes into bookings, with a solid basic. Suits your Curve Media phone-sales background. Posted 16 Dec.",
+    "checked": "2026-12-31T17:55:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed Bedford sales search"
+  },
+  {
     "id": "findcore-luton-telesales-executive-1231",
     "category": "Sales trainee",
     "title": "Telesales Executive",
@@ -10,8 +38,8 @@
     "link": "https://www.reed.co.uk/jobs/telesales-executive/57712694",
     "closes": "",
     "why": "Office-based B2B phone sales of conference places with training — previous sales experience is advantageous but not essential, and your Curve Media cold-calling fits. Posted about a week ago.",
-    "checked": "2026-12-31T16:50:00Z",
-    "checkNote": "Reed page live with Apply + listed on Reed FindCore employer page"
+    "checked": "2026-12-31T17:55:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed search (31 Dec 17:31)"
   },
   {
     "id": "green-light-bedford-sales-advisor-energy-1231",
@@ -24,8 +52,8 @@
     "link": "https://www.reed.co.uk/jobs/sales-advisor/57646023",
     "closes": "",
     "why": "Office-based B2B energy sales in Bedford with full training — no previous sales experience needed, and the OTE clears £30k. Posted 3 Dec.",
-    "checked": "2026-12-31T16:50:00Z",
-    "checkNote": "Reed page live with Apply + listed on Reed Bedford sales search"
+    "checked": "2026-12-31T17:55:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed search (31 Dec 17:31)"
   },
   {
     "id": "taylors-northampton-trainee-lettings-negotiator-1231",
@@ -38,7 +66,7 @@
     "link": "https://www.reed.co.uk/jobs/trainee-lettings-negotiator/57665406",
     "closes": "",
     "why": "Estate-agency trainee sales role (valuations, viewings, negotiating lets); sales background preferred but not required. Needs a full licence and your own car.",
-    "checked": "2026-12-31T16:50:00Z",
-    "checkNote": "Reed page live with Apply + listed on Reed Northampton negotiator search"
+    "checked": "2026-12-31T17:55:00Z",
+    "checkNote": "Reed page live with Apply + listed on Reed search (31 Dec 17:31)"
   }
 ]
